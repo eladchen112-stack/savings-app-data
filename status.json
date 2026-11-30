@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "lastRun": {
-    "finished": "2026-11-30T14:22:31Z",
-    "runId": 46431075393,
-    "trigger": "watchdog",
+    "finished": "2026-11-30T23:04:00Z",
+    "runId": 46522895973,
+    "trigger": "external",
     "result": "failure",
     "sitesRead": true
   },
@@ -14,17 +14,16 @@
   "tableCells": 1222,
   "voucherRows": 677,
   "clubLists": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "lists": 10,
-    "read": 9,
+    "read": 10,
     "failed": [
-      "shufersal-cal",
       "writing"
     ],
     "added": 0,
     "changed": 0,
-    "vanished": 1,
-    "confirmed": 528
+    "vanished": 2,
+    "confirmed": 531
   },
   "lastSuccessSlot": "2026-11-30T08:00:00Z",
   "lastSuccessTrigger": "external",
