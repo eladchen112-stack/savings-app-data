@@ -1,0 +1,16 @@
+{
+  "configVersion": 1,
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "pops": { "enabled": true, "blockedStores": [], "blockedBenefits": [] },
+  "update": { "minVersionCode": 0, "recommendedVersionCode": 0 },
+  "flags": { "acceptedHere": true, "loudNotification": true, "notifyOncePerStorePerDay": false },
+  "tunables": {
+    "siteDetectionLimitMinutes": 5,
+    "reentryCooldownSeconds": 120,
+    "popMaxBenefits": 3,
+    "browserReminderGapMinutes": 60,
+    "browserReminderMaxPerDay": 3,
+    "refreshIntervalHours": 3
+  },
+  "checkoutPaths": {}
+}
