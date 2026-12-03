@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-03T16:03:42Z",
+ "generatedAt": "2026-12-03T18:06:05Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -16,7 +16,7 @@
    },
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/dream-card-%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "notes": "Checked on fox.co.il Dream Card page 2026-11-14: 'Dream Card Vip הוא כרטיס אשראי מבית MAX ... 15% צבירת נקודות בכל קניה עם הכרטיס באתר'. Needs site registration as a Dream Card member and paying with the Dream Card VIP card.",
    "source": "manual"
   },
@@ -35,7 +35,7 @@
    "validOnline": "yes",
    "stacksWithCoupons": false,
    "sourceUrl": "https://www.terminalx.com/help-dc-vip",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "notes": "Checked on terminalx.com help page 2026-11-14 (first 2026-11-02): '15% צבירת נקודות מסכום התשלום בפועל'. Club benefits do not stack with other promotions (page: 'ללא כפל מבצעים'). Needs login with the club ID on the site.",
    "source": "manual"
   },
@@ -54,7 +54,7 @@
    "validOnline": "yes",
    "stacksWithCoupons": false,
    "sourceUrl": "https://www.terminalx.com/help-dc-vip",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "notes": "Checked on terminalx.com help page 2026-11-14 (first 2026-11-02): '10% צבירת נקודות מסכום התשלום בפועל'. Club benefits do not stack with other promotions (page: 'ללא כפל מבצעים'). Needs login with the club ID on the site.",
    "source": "manual"
   },
@@ -74,7 +74,7 @@
    "actionTiming": "before_checkout",
    "validTo": "2028-03-01",
    "sourceUrl": "https://www.hvr.co.il/pics/site_home/pdf/hvr_terms_woltPlus.pdf",
-   "lastVerified": "2026-11-25",
+   "lastVerified": "2026-12-03",
    "notes": "Read in the club's public terms PDF 2026-11-25 (no login), rechecked weekly (pipeline/terms_check.py). Free Wolt+ for holders of an active Hever credit card: 'מחזיק כרטיס אשראי \"חבר\" זכאי למנוי Wolt+ ללא עלות'. Online: 'לבצע הזמנות ב-Wolt ללא תשלום דמי משלוח, בהזמנות מבתי עסק המשתתפים'. At least 6,000 ILS charged on the card per quarter; the six months without that condition run from the club's first message, whenever the holder joins (existing holders: 2.3.26 to 2.9.26), so no free half year is promised. Joined only through the personal link sent by SMS, so there is no actionUrl. validTo 1.3.2028 is a cap ('ובכל מקרה לא יאוחר'): the club or Wolt may stop it earlier.",
    "source": "manual"
   },
@@ -97,7 +97,7 @@
    "validTo": "2026-12-31",
    "actionUrl": "https://www.htzone.co.il/webview/102507/x",
    "sourceUrl": "https://www.htzone.co.il/webview/102507/x",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "notes": "Checked on the public HTZone page 2026-11-14 (no login): '500 ₪ מחיר רגיל 490 ₪ חבר htz 475 ₪ מחיר PRO²', '5% הנחה קבועה' for PRO² card holders. Online: 'שובר בשווי 500 ₪ למימוש ברשתות רמי לוי שיווק השקמה, רמי לוי באינטרנט'. Members-only club: buying needs an HTZone login. Up to 4 per month. Not valid in outlet stores. Offer 'עד גמר המלאי'; validTo is our cap, not on the page.",
    "source": "manual"
   },
@@ -120,7 +120,7 @@
    "validTo": "2026-12-31",
    "actionUrl": "https://www.htzone.co.il/webview/162686/x",
    "sourceUrl": "https://www.htzone.co.il/webview/162686/x",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "notes": "Checked on the public HTZone page 2026-11-14 (no login): '500 ₪ מחיר רגיל 500 ₪ חבר htz 462 ₪ מחיר PRO²', '7.5% הנחה קבועה' for PRO² card holders. Online: 'ניתן לממש את השובר באתר שופרסל אונליין ובסניפי שופרסל, דיל, שלי, אקספרס ויוניברס'. Members-only club: buying needs an HTZone login. One voucher per month. Offer 'עד גמר המלאי'; validTo is our cap, not on the page.",
    "source": "manual"
   },
@@ -23150,7 +23150,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23169,7 +23169,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23188,7 +23188,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23207,7 +23207,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23226,7 +23226,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23245,7 +23245,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://paisplus.co.il/cashcards/food-chains",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23264,7 +23264,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23283,7 +23283,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23302,7 +23302,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23321,7 +23321,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23340,7 +23340,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23359,7 +23359,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23378,7 +23378,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23397,7 +23397,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23416,7 +23416,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23435,7 +23435,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23454,7 +23454,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23473,7 +23473,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23492,7 +23492,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23511,7 +23511,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23530,7 +23530,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23549,7 +23549,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23568,7 +23568,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23587,7 +23587,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23606,7 +23606,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23625,7 +23625,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23644,7 +23644,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23663,7 +23663,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23682,7 +23682,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23723,7 +23723,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23742,7 +23742,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23761,7 +23761,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23780,7 +23780,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23799,7 +23799,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23818,7 +23818,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23837,7 +23837,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23856,7 +23856,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://paisplus.co.il/cashcards/food-chains",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23875,7 +23875,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23894,7 +23894,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://paisplus.co.il/cashcards/food-chains",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -23913,7 +23913,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://paisplus.co.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25622,7 +25622,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25641,7 +25641,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25660,7 +25660,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25679,7 +25679,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25698,7 +25698,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25717,7 +25717,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25736,7 +25736,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25755,7 +25755,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25774,7 +25774,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25793,7 +25793,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25812,7 +25812,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25831,7 +25831,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25850,7 +25850,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25869,7 +25869,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25888,7 +25888,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25907,7 +25907,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25926,7 +25926,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25945,7 +25945,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25964,7 +25964,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -25983,7 +25983,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26002,7 +26002,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26021,7 +26021,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26040,7 +26040,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26059,7 +26059,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26078,7 +26078,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26097,7 +26097,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26116,7 +26116,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26135,7 +26135,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26154,7 +26154,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26173,7 +26173,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26192,7 +26192,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26211,7 +26211,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26230,7 +26230,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26249,7 +26249,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26268,7 +26268,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26287,7 +26287,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26306,7 +26306,7 @@
    ],
    "validOnline": "yes",
    "sourceUrl": "https://tovplus.org.il/cashcards/networks",
-   "lastVerified": "2026-12-02",
+   "lastVerified": "2026-12-03",
    "source": "golden",
    "type": "loaded_card",
    "actionTiming": "before_checkout",
@@ -26778,6 +26778,24 @@
    "actionUrl": "https://femina.co.il/",
    "sourceUrl": "https://femina.co.il/",
    "lastVerified": "2026-11-28",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:fixfixfixfix:signup",
+   "storeId": "fixfixfixfix",
+   "type": "coupon_code",
+   "title": "15% הנחה בהרשמה, לקנייה אחת באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.fixfixfixfix.co.il/",
+   "sourceUrl": "https://www.fixfixfixfix.co.il/",
+   "lastVerified": "2026-12-03",
    "source": "golden"
   },
   {
@@ -28357,7 +28375,7 @@
    "club": "ashmoret",
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:ashmoret:fox-home",
@@ -28365,7 +28383,7 @@
    "club": "ashmoret",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:ashmoret:laline",
@@ -28373,7 +28391,7 @@
    "club": "ashmoret",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:ashmoret:mega-sport",
@@ -28381,7 +28399,7 @@
    "club": "ashmoret",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:ashmoret:terminal-x",
@@ -28389,7 +28407,7 @@
    "club": "ashmoret",
    "validOnline": "yes",
    "sourceUrl": "https://www.terminalx.com/help-giftcards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:behatzdaa:fox-home",
@@ -28397,7 +28415,7 @@
    "club": "behatzdaa",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:behatzdaa:laline",
@@ -28405,7 +28423,7 @@
    "club": "behatzdaa",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:behatzdaa:mega-sport",
@@ -28413,7 +28431,7 @@
    "club": "behatzdaa",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:buyme-all:417skincare",
@@ -39693,7 +39711,7 @@
    "club": "histadrut",
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:histadrut:fox-home",
@@ -39701,7 +39719,7 @@
    "club": "histadrut",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:histadrut:laline",
@@ -39709,7 +39727,7 @@
    "club": "histadrut",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:histadrut:mega-sport",
@@ -39717,7 +39735,7 @@
    "club": "histadrut",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:isracard-giftcard:ace",
@@ -39797,7 +39815,7 @@
    "club": "isracard-giftcard",
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:isracard-giftcard:fox-home",
@@ -39805,7 +39823,7 @@
    "club": "isracard-giftcard",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:isracard-giftcard:golf-co",
@@ -39853,7 +39871,7 @@
    "club": "isracard-giftcard",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:isracard-giftcard:lametayel",
@@ -39877,7 +39895,7 @@
    "club": "isracard-giftcard",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:isracard-giftcard:motsesim",
@@ -39989,7 +40007,7 @@
    "club": "mizrahi",
    "validOnline": "yes",
    "sourceUrl": "https://www.terminalx.com/help-giftcards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:police-funds:fox-home",
@@ -39997,7 +40015,7 @@
    "club": "police-funds",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:police-funds:laline",
@@ -40005,7 +40023,7 @@
    "club": "police-funds",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:police-funds:terminal-x",
@@ -40013,7 +40031,7 @@
    "club": "police-funds",
    "validOnline": "yes",
    "sourceUrl": "https://www.terminalx.com/help-giftcards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:shelach:mega-sport",
@@ -40021,7 +40039,7 @@
    "club": "shelach",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:aa-orthopedics",
@@ -40317,7 +40335,7 @@
    "club": "swish",
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:fox-home",
@@ -40325,7 +40343,7 @@
    "club": "swish",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:gabys",
@@ -40485,7 +40503,7 @@
    "club": "swish",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:lavido",
@@ -40525,7 +40543,7 @@
    "club": "swish",
    "validOnline": "unknown",
    "sourceUrl": "https://www.megasport.co.il/pages/gift-cards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:minene",
@@ -40741,7 +40759,7 @@
    "club": "swish",
    "validOnline": "yes",
    "sourceUrl": "https://www.terminalx.com/help-giftcards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:swish:thenorthface",
@@ -40853,7 +40871,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://www.castro.com/customer-care/faq",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:footlocker",
@@ -40861,7 +40879,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://tavhazahav.shufersal.co.il/tavhazahav/",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:fox",
@@ -40869,7 +40887,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://fox.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:fox-home",
@@ -40877,7 +40895,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://www.foxhome.co.il/pages/cards-info",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:laline",
@@ -40885,7 +40903,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://www.laline.co.il/pages/%D7%A8%D7%9B%D7%99%D7%A9%D7%94-%D7%91%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%A9%D7%95%D7%91%D7%A8%D7%99-%D7%A7%D7%A0%D7%99%D7%94-gift-card",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:mega-sport",
@@ -40893,7 +40911,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://tavhazahav.shufersal.co.il/tavhazahav/",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:shilav",
@@ -40901,7 +40919,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://tavhazahav.shufersal.co.il/tavhazahav/",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:shufersal",
@@ -40909,7 +40927,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://tavhazahav.shufersal.co.il/tavhazahav/",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:terminal-x",
@@ -40917,7 +40935,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://www.terminalx.com/help-giftcards",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   },
   {
    "id": "accepted:tav-hazahav:yves-rocher",
@@ -40925,7 +40943,7 @@
    "club": "tav-hazahav",
    "validOnline": "yes",
    "sourceUrl": "https://tavhazahav.shufersal.co.il/tavhazahav/",
-   "lastVerified": "2026-12-02"
+   "lastVerified": "2026-12-03"
   }
  ]
 }
