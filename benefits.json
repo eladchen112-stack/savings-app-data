@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-03T04:09:33Z",
+ "generatedAt": "2026-12-03T05:22:55Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -12692,12 +12692,11 @@
    "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=FF007D5A-4D6B-4C14-A33D-455BBCA4&note=&category_id=7",
    "discount": {
     "kind": "percent",
-    "value": 44,
+    "value": 10,
     "faceValue": 50.0,
-    "price": 28.0,
-    "regularPrice": 45.0
+    "price": 45.0
    },
-   "title": "תו קנייה קרדיט למשלוחה בישראכרט TOP: חיסכון 44% · אחד בעסקה"
+   "title": "תו קנייה קרדיט למשלוחה בישראכרט TOP: חיסכון 10% · אחד בעסקה"
   },
   {
    "id": "golden:isracard-top:motsesim",
@@ -23383,60 +23382,19 @@
    "title": "תו נטען רשתות: 25% הנחה בטעינה"
   },
   {
-   "id": "golden:poalim:carolina-lemke",
-   "storeId": "carolina-lemke",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
-  },
-  {
-   "id": "golden:poalim:castro",
-   "storeId": "castro",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
-  },
-  {
    "id": "golden:poalim:footlocker",
    "storeId": "footlocker",
    "requires": [
     "poalim"
    ],
    "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
     "value": 27,
@@ -23452,12 +23410,13 @@
     "poalim"
    ],
    "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
     "value": 27,
@@ -23473,12 +23432,13 @@
     "poalim"
    ],
    "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
     "value": 27,
@@ -23488,60 +23448,19 @@
    "title": "DREAM CARD בהפועלים: חיסכון 27%"
   },
   {
-   "id": "golden:poalim:hoodies",
-   "storeId": "hoodies",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
-  },
-  {
-   "id": "golden:poalim:kiko",
-   "storeId": "kiko",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
-  },
-  {
    "id": "golden:poalim:laline",
    "storeId": "laline",
    "requires": [
     "poalim"
    ],
    "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
     "value": 27,
@@ -23557,12 +23476,13 @@
     "poalim"
    ],
    "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
     "value": 27,
@@ -23572,67 +23492,26 @@
    "title": "DREAM CARD בהפועלים: חיסכון 27%"
   },
   {
-   "id": "golden:poalim:topten",
-   "storeId": "topten",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
-  },
-  {
    "id": "golden:poalim:wolt",
    "storeId": "wolt",
    "requires": [
     "poalim"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
+   "lastVerified": "2026-12-03",
    "source": "golden",
+   "validTo": "2026-12-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
    "discount": {
     "kind": "percent",
-    "value": 21,
+    "value": 20,
     "faceValue": 100,
-    "price": 79
+    "price": 80.0
    },
-   "title": "שובר WOLT בהפועלים: חיסכון 21%"
-  },
-  {
-   "id": "golden:poalim:yves-rocher",
-   "storeId": "yves-rocher",
-   "requires": [
-    "poalim"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "lastVerified": "2026-11-30",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 100,
-    "price": 79
-   },
-   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+   "title": "שובר WOLT בהפועלים: חיסכון 20%"
   },
   {
    "id": "golden:shufersal-4u:afrodita",
@@ -27486,6 +27365,132 @@
    "sourceUrl": "https://yvesrocher.co.il/",
    "lastVerified": "2026-11-08",
    "source": "golden"
+  },
+  {
+   "id": "golden:poalim:carolina-lemke",
+   "storeId": "carolina-lemke",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+  },
+  {
+   "id": "golden:poalim:castro",
+   "storeId": "castro",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+  },
+  {
+   "id": "golden:poalim:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+  },
+  {
+   "id": "golden:poalim:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+  },
+  {
+   "id": "golden:poalim:topten",
+   "storeId": "topten",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
+  },
+  {
+   "id": "golden:poalim:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "poalim"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "lastVerified": "2026-11-30",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder/Shopping",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 100,
+    "price": 79
+   },
+   "title": "LOVE GIFT CARD בהפועלים: חיסכון 21%"
   },
   {
    "id": "golden:amex:pandazzz",
