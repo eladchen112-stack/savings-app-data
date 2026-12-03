@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-03T13:22:56Z",
+ "generatedAt": "2026-12-03T16:03:42Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -7930,6 +7930,28 @@
    "title": "שובר נעמן בקורפורייט: חיסכון 55% · בחנות בלבד · בלי כפל מבצעים"
   },
   {
+   "id": "golden:corporate:nimrod",
+   "storeId": "nimrod",
+   "requires": [
+    "corporate"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.mycorporate.co.il/?page=Benefit&uuid=98326533-9FA9-4F74-8264-08794FD9",
+   "lastVerified": "2026-12-03",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.mycorporate.co.il/?page=Benefit&uuid=98326533-9FA9-4F74-8264-08794FD9",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 100,
+    "price": 85
+   },
+   "title": "תו קנייה לנעלי נמרוד בקורפורייט: חיסכון 15% · בחנות בלבד · אחד בעסקה"
+  },
+  {
    "id": "golden:corporate:rami-levy",
    "storeId": "rami-levy",
    "requires": [
@@ -7972,6 +7994,28 @@
     "price": 170.0
    },
    "title": "שובר REPLAY בקורפורייט: חיסכון 15% · בחנות בלבד"
+  },
+  {
+   "id": "golden:corporate:steimatzky",
+   "storeId": "steimatzky",
+   "requires": [
+    "corporate"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.mycorporate.co.il/?page=Benefit&uuid=D03F0FBD-0678-4D8C-A4BB-D8B70CBE",
+   "lastVerified": "2026-12-03",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.mycorporate.co.il/?page=Benefit&uuid=D03F0FBD-0678-4D8C-A4BB-D8B70CBE",
+   "discount": {
+    "kind": "percent",
+    "value": 12,
+    "faceValue": 100,
+    "price": 88
+   },
+   "title": "שובר לרכישה באתר סטימצקי בקורפורייט: חיסכון 12% · בחנות בלבד"
   },
   {
    "id": "golden:corporate:steve-madden",
@@ -27745,6 +27789,24 @@
    "source": "golden"
   },
   {
+   "id": "golden:everyone:tevanaot:signup",
+   "storeId": "tevanaot",
+   "type": "coupon_code",
+   "title": "10% הנחה בהרשמה, לקנייה ראשונה באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.tevanaot.co.il/",
+   "sourceUrl": "https://www.tevanaot.co.il/",
+   "lastVerified": "2026-12-03",
+   "source": "golden"
+  },
+  {
    "id": "golden:everyone:the-nest:signup",
    "storeId": "the-nest",
    "type": "coupon_code",
@@ -27796,6 +27858,96 @@
    "actionUrl": "https://www.timberland.co.il/",
    "sourceUrl": "https://www.timberland.co.il/",
    "lastVerified": "2026-11-14",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:tlite:signup",
+   "storeId": "tlite",
+   "type": "coupon_code",
+   "title": "10% הנחה בהרשמה, לקנייה ראשונה באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.tlite.co.il/",
+   "sourceUrl": "https://www.tlite.co.il/",
+   "lastVerified": "2026-12-03",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:twentyfourseven:signup",
+   "storeId": "twentyfourseven",
+   "type": "coupon_code",
+   "title": "15% הנחה בהרשמה, לקנייה אחת באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://twentyfourseven.co.il/",
+   "sourceUrl": "https://twentyfourseven.co.il/",
+   "lastVerified": "2026-12-03",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:ulike:signup",
+   "storeId": "ulike",
+   "type": "coupon_code",
+   "title": "5% הנחה בהרשמה, לקנייה ראשונה באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://ulike.co.il/",
+   "sourceUrl": "https://ulike.co.il/",
+   "lastVerified": "2026-12-03",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:vans:signup",
+   "storeId": "vans",
+   "type": "coupon_code",
+   "title": "10% הנחה בהרשמה, לקנייה אחת באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://vans.co.il/product-category/outlet/%d7%a0%d7%a9%d7%99%d7%9d-outlet/",
+   "sourceUrl": "https://vans.co.il/product-category/outlet/%d7%a0%d7%a9%d7%99%d7%9d-outlet/",
+   "lastVerified": "2026-12-03",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:venta:signup",
+   "storeId": "venta",
+   "type": "coupon_code",
+   "title": "25% הנחה בהרשמה, לקנייה אחת באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 25
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://venta.co.il/",
+   "sourceUrl": "https://venta.co.il/",
+   "lastVerified": "2026-12-03",
    "source": "golden"
   },
   {
@@ -27868,6 +28020,24 @@
    "actionUrl": "https://yoloshops.co.il/",
    "sourceUrl": "https://yoloshops.co.il/",
    "lastVerified": "2026-11-28",
+   "source": "golden"
+  },
+  {
+   "id": "golden:everyone:yoozit:signup",
+   "storeId": "yoozit",
+   "type": "coupon_code",
+   "title": "5% הנחה בהרשמה, לקנייה ראשונה באתר",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.yoozit.co/",
+   "sourceUrl": "https://www.yoozit.co/",
+   "lastVerified": "2026-12-03",
    "source": "golden"
   },
   {
