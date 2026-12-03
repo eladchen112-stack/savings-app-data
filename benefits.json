@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-02T23:04:22Z",
+ "generatedAt": "2026-12-03T04:09:33Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -139,8 +139,8 @@
    "validFrom": "2026-01-01",
    "validTo": "2031-01-01",
    "sourceUrl": "https://prices.shufersal.co.il/",
-   "lastVerified": "2026-12-01",
-   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261201-034000. Raw description: 599שח ומעלה-מתנה לבחירה-אונליין",
+   "lastVerified": "2026-12-03",
+   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261203-034000. Raw description: 599שח ומעלה-מתנה לבחירה-אונליין",
    "discount": {
     "kind": "product",
     "value": 1,
@@ -160,8 +160,8 @@
    "validFrom": "2026-11-29",
    "validTo": "2027-01-02",
    "sourceUrl": "https://res.cloudinary.com/shufersal/prod/policy/Takanon_SBOX.pdf",
-   "lastVerified": "2026-12-01",
-   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261201-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
+   "lastVerified": "2026-12-03",
+   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261203-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
    "source": "shufersal-promos"
   },
   {
