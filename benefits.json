@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-03T05:22:55Z",
+ "generatedAt": "2026-12-03T05:49:07Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -56,6 +56,26 @@
    "sourceUrl": "https://www.terminalx.com/help-dc-vip",
    "lastVerified": "2026-12-02",
    "notes": "Checked on terminalx.com help page 2026-11-14 (first 2026-11-02): '10% צבירת נקודות מסכום התשלום בפועל'. Club benefits do not stack with other promotions (page: 'ללא כפל מבצעים'). Needs login with the club ID on the site.",
+   "source": "manual"
+  },
+  {
+   "id": "hever-credit:wolt",
+   "storeId": "wolt",
+   "type": "free_subscription",
+   "title": "Wolt+ חינם לכרטיס אשראי חבר, בחיוב 6,000 ₪ ברבעון",
+   "requires": [
+    "hever-credit"
+   ],
+   "discount": {
+    "kind": "product",
+    "value": 1
+   },
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "validTo": "2028-03-01",
+   "sourceUrl": "https://www.hvr.co.il/pics/site_home/pdf/hvr_terms_woltPlus.pdf",
+   "lastVerified": "2026-11-25",
+   "notes": "Read in the club's public terms PDF 2026-11-25 (no login), rechecked weekly (pipeline/terms_check.py). Free Wolt+ for holders of an active Hever credit card: 'מחזיק כרטיס אשראי \"חבר\" זכאי למנוי Wolt+ ללא עלות'. Online: 'לבצע הזמנות ב-Wolt ללא תשלום דמי משלוח, בהזמנות מבתי עסק המשתתפים'. At least 6,000 ILS charged on the card per quarter; the six months without that condition run from the club's first message, whenever the holder joins (existing holders: 2.3.26 to 2.9.26), so no free half year is promised. Joined only through the personal link sent by SMS, so there is no actionUrl. validTo 1.3.2028 is a cap ('ובכל מקרה לא יאוחר'): the club or Wolt may stop it earlier.",
    "source": "manual"
   },
   {
