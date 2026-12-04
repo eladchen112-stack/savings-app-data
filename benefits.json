@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-04T05:49:11Z",
+ "generatedAt": "2026-12-04T13:23:13Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -12890,12 +12890,11 @@
    "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=0eb00c44-1142-4ebb-b9e5-3181c3bd",
    "discount": {
     "kind": "percent",
-    "value": 16,
+    "value": 6,
     "faceValue": 250,
-    "price": 210,
-    "regularPrice": 235
+    "price": 235
    },
-   "title": "שובר מחסני חשמל בישראכרט TOP: חיסכון 16% · בחנות בלבד · אחד בעסקה"
+   "title": "שובר מחסני חשמל בישראכרט TOP: חיסכון 6% · בחנות בלבד · אחד בעסקה"
   },
   {
    "id": "golden:isracard-top:mango",
@@ -23932,7 +23931,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
@@ -23954,7 +23953,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
@@ -24042,7 +24041,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
@@ -24064,7 +24063,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
@@ -24130,7 +24129,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
@@ -24174,7 +24173,7 @@
    ],
    "validOnline": "unknown",
    "sourceUrl": "https://www.bankhapoalim.co.il/he/Poalim-Wonder",
-   "lastVerified": "2026-11-30",
+   "lastVerified": "2026-12-04",
    "source": "golden",
    "validTo": "2026-12-31",
    "type": "prepaid_voucher",
