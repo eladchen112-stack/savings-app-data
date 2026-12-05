@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-05T05:25:27Z",
+ "generatedAt": "2026-12-05T13:22:58Z",
  "benefits": [
   {
    "id": "dream-card-vip:fox",
@@ -26189,12 +26189,11 @@
    "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65",
    "discount": {
     "kind": "percent",
-    "value": 26,
+    "value": 15,
     "faceValue": 200.0,
-    "price": 149.0,
-    "regularPrice": 170.0
+    "price": 170.0
    },
-   "title": "שובר ל- URBANICA בשופרסל 4U: חיסכון 26% · עד 2 בעסקה"
+   "title": "שובר ל- URBANICA בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:vardinon",
