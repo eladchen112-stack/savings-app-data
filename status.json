@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "lastRun": {
-    "finished": "2026-12-08T23:37:31Z",
-    "runId": 48171832487,
+    "finished": "2026-12-09T05:26:11Z",
+    "runId": 48230439653,
     "trigger": "external",
     "result": "success",
     "sitesRead": true
   },
-  "lastSuccess": "2026-12-08T23:37:31Z",
-  "lastSuccessIsrael": "2026-12-09 01:37",
-  "runId": 48171832487,
+  "lastSuccess": "2026-12-09T05:26:11Z",
+  "lastSuccessIsrael": "2026-12-09 07:26",
+  "runId": 48230439653,
   "benefitCount": 1650,
   "tableCells": 1565,
-  "voucherRows": 777,
+  "voucherRows": 793,
   "clubLists": {
     "date": "2026-12-09",
     "lists": 12,
@@ -23,7 +23,7 @@
     "vanished": 0,
     "confirmed": 815
   },
-  "lastSuccessSlot": "2026-12-08T22:00:00Z",
+  "lastSuccessSlot": "2026-12-09T04:40:00Z",
   "lastSuccessTrigger": "external",
   "poppableCount": 977,
   "coverage": {
