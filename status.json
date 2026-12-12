@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "lastRun": {
-    "finished": "2026-12-12T13:41:35Z",
-    "runId": 48975501420,
-    "trigger": "external",
-    "result": "failure",
+    "finished": "2026-12-12T14:20:36Z",
+    "runId": 48981633652,
+    "trigger": "watchdog",
+    "result": "cancelled",
     "sitesRead": true
   },
   "lastSuccess": "2026-12-12T00:31:14Z",
