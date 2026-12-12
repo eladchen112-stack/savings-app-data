@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "lastRun": {
-    "finished": "2026-12-12T06:27:46Z",
-    "runId": 48938079556,
-    "trigger": "watchdog",
+    "finished": "2026-12-12T08:15:48Z",
+    "runId": 48950070052,
+    "trigger": "external",
     "result": "failure",
-    "sitesRead": true
+    "sitesRead": false
   },
   "lastSuccess": "2026-12-12T00:31:14Z",
   "lastSuccessIsrael": "2026-12-12 02:31",
