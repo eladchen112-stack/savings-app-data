@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "lastRun": {
-    "finished": "2026-12-18T14:39:16Z",
-    "runId": 50307436215,
-    "trigger": "watchdog",
-    "result": "success",
+    "finished": "2026-12-19T01:43:55Z",
+    "runId": 50397548581,
+    "trigger": "external",
+    "result": "failure",
     "sitesRead": true
   },
   "lastSuccess": "2026-12-18T14:39:16Z",
@@ -14,14 +14,14 @@
   "tableCells": 3364,
   "voucherRows": 968,
   "clubLists": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "lists": 13,
     "read": 13,
     "failed": [],
-    "added": 1,
+    "added": 7,
     "changed": 1,
     "vanished": 0,
-    "confirmed": 983
+    "confirmed": 984
   },
   "lastSuccessSlot": "2026-12-18T12:40:00Z",
   "lastSuccessTrigger": "watchdog",
