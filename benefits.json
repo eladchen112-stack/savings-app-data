@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-20T05:29:39Z",
+ "generatedAt": "2026-12-20T13:30:00Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -56154,7 +56154,10 @@
     "kind": "percent",
     "value": 5,
     "faceValue": 100,
-    "price": 95
+    "price": 95,
+    "clubPrice": 80,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
    },
    "title": "תו קנייה לניצת הדובדבן בישראכרט TOP: חיסכון 5% · בחנות בלבד"
   },
