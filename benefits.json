@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-21T05:34:21Z",
+ "generatedAt": "2026-12-21T13:31:48Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -56182,10 +56182,7 @@
     "kind": "percent",
     "value": 15,
     "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 59.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 85.0
    },
    "title": "תו קנייה לנעלי נמרוד בישראכרט TOP: חיסכון 15% · בחנות בלבד · אחד בעסקה"
   },
@@ -85559,20 +85556,20 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
    "lastVerified": "2026-12-21",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 79.0,
+    "faceValue": 200.0,
+    "price": 170.0,
+    "clubPrice": 149.0,
     "clubPerMonth": 1,
     "pricePerMonth": 5
    },
@@ -85956,19 +85953,22 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=d59488e2-2bb0-4681-9201-3fc9bbdb",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A",
    "lastVerified": "2026-12-21",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=d59488e2-2bb0-4681-9201-3fc9bbdb",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0
+    "faceValue": 200.0,
+    "price": 170.0,
+    "clubPrice": 149.0,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
    },
    "title": "שובר ל-HOODIES בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
@@ -86990,7 +86990,10 @@
     "kind": "percent",
     "value": 15,
     "faceValue": 200.0,
-    "price": 170.0
+    "price": 170.0,
+    "clubPrice": 149.0,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
    },
    "title": "שובר ל- URBANICA בשופרסל 4U: חיסכון 15% · בחנות בלבד · עד 2 בעסקה"
   },
