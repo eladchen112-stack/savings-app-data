@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T13:31:53Z",
+ "generatedAt": "2026-12-23T20:31:01Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -81080,6 +81080,24 @@
     "value": 25
    },
    "title": "תו נטען רשתות: 25% הנחה בטעינה"
+  },
+  {
+   "id": "golden:pais-plus:good-pharm",
+   "storeId": "good-pharm",
+   "requires": [
+    "pais-plus"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://paisplus.co.il/product/35569",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 5.0
+   },
+   "title": "פיס פלוס: 5% הנחה",
+   "payment": "any"
   },
   {
    "id": "golden:pais-plus:h-and-o",
