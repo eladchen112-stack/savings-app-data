@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-23T05:32:00Z",
+ "generatedAt": "2026-12-23T13:31:53Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -85264,10 +85264,7 @@
     "kind": "percent",
     "value": 20,
     "faceValue": 200.0,
-    "price": 160.0,
-    "clubPrice": 139.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 160.0
    },
    "title": "תו קניה ל-AMERICAN EAGLE בשופרסל 4U: חיסכון 20% · בחנות בלבד"
   },
@@ -85546,10 +85543,7 @@
     "kind": "percent",
     "value": 15,
     "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 79.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 85.0
    },
    "title": "שובר ל-CASTRO בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
@@ -85662,10 +85656,7 @@
     "kind": "percent",
     "value": 20,
     "faceValue": 200.0,
-    "price": 160.0,
-    "clubPrice": 149.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 160.0
    },
    "title": "תו קניה לרשת FOX בשופרסל 4U: חיסכון 20%"
   },
@@ -85717,29 +85708,6 @@
     "pricePerMonth": 5
    },
    "title": "תו קנייה לרשת גולברי בשופרסל 4U: חיסכון 18% · בחנות בלבד · אחד בעסקה"
-  },
-  {
-   "id": "golden:shufersal-4u:golda",
-   "storeId": "golda",
-   "requires": [
-    "shufersal-4u"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=D34C5F78-240C-4A7C-90CC-6C36CCE8&category_id=7",
-   "lastVerified": "2026-12-23",
-   "source": "golden",
-   "validTo": "2026-12-31",
-   "redeemUntil": "2028-06-01",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=D34C5F78-240C-4A7C-90CC-6C36CCE8&category_id=7",
-   "discount": {
-    "kind": "percent",
-    "value": 21,
-    "faceValue": 124,
-    "price": 98
-   },
-   "title": "קילו יוגורט+6 תוספות ברשת גולדה בשופרסל 4U: חיסכון 21% · בחנות בלבד"
   },
   {
    "id": "golden:shufersal-4u:golf",
@@ -85803,10 +85771,7 @@
     "kind": "percent",
     "value": 18,
     "faceValue": 200.0,
-    "price": 165.0,
-    "clubPrice": 149.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 165.0
    },
    "title": "שובר לרשת GOLF&KIDS בשופרסל 4U: חיסכון 18% · בחנות בלבד · עד 2 בעסקה"
   },
@@ -85943,10 +85908,7 @@
     "kind": "percent",
     "value": 15,
     "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 75.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 85.0
    },
    "title": "שובר ל-HOODIES בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
@@ -86012,10 +85974,7 @@
     "kind": "percent",
     "value": 18,
     "faceValue": 200.0,
-    "price": 165.0,
-    "clubPrice": 149.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 165.0
    },
    "title": "שובר לרשת INTIMA בשופרסל 4U: חיסכון 18% · בחנות בלבד · עד 2 בעסקה"
   },
@@ -86048,20 +86007,20 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=AC79778C-E173-417F-A7CD-93EE4F8E&category_id=81",
-   "lastVerified": "2026-12-23",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=E410923C-4B4F-4FBC-B17C-FDAF3516&category_id=81",
+   "lastVerified": "2026-12-22",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-23",
+   "redeemUntil": "2031-12-22",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=AC79778C-E173-417F-A7CD-93EE4F8E&category_id=81",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=E410923C-4B4F-4FBC-B17C-FDAF3516&category_id=81",
    "discount": {
     "kind": "percent",
     "value": 10,
-    "faceValue": 100.0,
-    "price": 90.0,
-    "clubPrice": 79.0,
+    "faceValue": 200.0,
+    "price": 179.0,
+    "clubPrice": 165.0,
     "clubPerMonth": 1,
     "pricePerMonth": 5
    },
@@ -86074,24 +86033,21 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
-   "lastVerified": "2026-12-23",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2",
+   "lastVerified": "2026-12-22",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 79.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "faceValue": 200.0,
+    "price": 170.0
    },
-   "title": "שובר ל-KIKO MILANO בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
+   "title": "שובר ל- KIKO MILANO בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:kitan",
@@ -86300,29 +86256,6 @@
    "title": "שובר לרשת שוקולד LEONIDAS בשופרסל 4U: חיסכון 10%"
   },
   {
-   "id": "golden:shufersal-4u:maafe-neeman",
-   "storeId": "maafe-neeman",
-   "requires": [
-    "shufersal-4u"
-   ],
-   "validOnline": "unknown",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=08fb9d54-f7b4-499e-bcdd-fe8d11a5&category_id=7",
-   "lastVerified": "2026-12-23",
-   "source": "golden",
-   "validTo": "2026-12-31",
-   "redeemUntil": "2030-12-30",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=08fb9d54-f7b4-499e-bcdd-fe8d11a5&category_id=7",
-   "discount": {
-    "kind": "percent",
-    "value": 15,
-    "faceValue": 100,
-    "price": 85
-   },
-   "title": "תו קנייה למאפה נאמן בשופרסל 4U: חיסכון 15%"
-  },
-  {
    "id": "golden:shufersal-4u:magnolia",
    "storeId": "magnolia",
    "requires": [
@@ -86416,29 +86349,6 @@
     "price": 85
    },
    "title": "שובר למקדונלדס בשופרסל 4U: חיסכון 15%"
-  },
-  {
-   "id": "golden:shufersal-4u:mega-sport",
-   "storeId": "mega-sport",
-   "requires": [
-    "shufersal-4u"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a29b011a-1dad-4302-b338-91147c61&category_id=81",
-   "lastVerified": "2026-12-23",
-   "source": "golden",
-   "validTo": "2026-12-31",
-   "redeemUntil": "2031-08-02",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a29b011a-1dad-4302-b338-91147c61&category_id=81",
-   "discount": {
-    "kind": "percent",
-    "value": 25,
-    "faceValue": 100.0,
-    "price": 75.0
-   },
-   "title": "תו קנייה למגה ספורט בשופרסל 4U: חיסכון 25% · בחנות בלבד"
   },
   {
    "id": "golden:shufersal-4u:mexicana",
@@ -86549,10 +86459,7 @@
     "kind": "percent",
     "value": 12,
     "faceValue": 100,
-    "price": 88,
-    "clubPrice": 79,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 88
    },
    "title": "תו קנייה ל\"מוצצים\" בשופרסל 4U: חיסכון 12% · בחנות בלבד · עד 2 בעסקה"
   },
@@ -86927,24 +86834,21 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a54ce748-948a-4d57-aecd-30db36a7",
-   "lastVerified": "2026-12-23",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
+   "lastVerified": "2026-12-22",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a54ce748-948a-4d57-aecd-30db36a7",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0,
-    "clubPrice": 79.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "faceValue": 200.0,
+    "price": 170.0
    },
-   "title": "שובר ל-TOPTEN בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
+   "title": "תו קנייה LOVE CARD בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:toys-r-us",
@@ -87025,22 +86929,19 @@
     "shufersal-4u"
    ],
    "validOnline": "no",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=755e413d-e615-4f88-8e4e-bab7f354",
-   "lastVerified": "2026-12-23",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=7399C685-A84D-47E4-B34E-F9F91FB1",
+   "lastVerified": "2026-12-22",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-09-01",
+   "redeemUntil": "2031-11-30",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=755e413d-e615-4f88-8e4e-bab7f354",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=7399C685-A84D-47E4-B34E-F9F91FB1",
    "discount": {
     "kind": "percent",
     "value": 20,
-    "faceValue": 100.0,
-    "price": 80.0,
-    "clubPrice": 65.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "faceValue": 200.0,
+    "price": 160.0
    },
    "title": "שובר לרשת ורדינון בשופרסל 4U: חיסכון 20% · בחנות בלבד"
   },
@@ -95040,6 +94941,75 @@
    "sourceUrl": "https://yvesrocher.co.il/",
    "lastVerified": "2026-11-08",
    "source": "golden"
+  },
+  {
+   "id": "golden:shufersal-4u:golda",
+   "storeId": "golda",
+   "requires": [
+    "shufersal-4u"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=D34C5F78-240C-4A7C-90CC-6C36CCE8&category_id=7",
+   "lastVerified": "2026-12-23",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2028-06-01",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=D34C5F78-240C-4A7C-90CC-6C36CCE8&category_id=7",
+   "discount": {
+    "kind": "percent",
+    "value": 21,
+    "faceValue": 124,
+    "price": 98
+   },
+   "title": "קילו יוגורט+6 תוספות ברשת גולדה בשופרסל 4U: חיסכון 21% · בחנות בלבד"
+  },
+  {
+   "id": "golden:shufersal-4u:maafe-neeman",
+   "storeId": "maafe-neeman",
+   "requires": [
+    "shufersal-4u"
+   ],
+   "validOnline": "unknown",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=08fb9d54-f7b4-499e-bcdd-fe8d11a5&category_id=7",
+   "lastVerified": "2026-12-23",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2030-12-30",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=08fb9d54-f7b4-499e-bcdd-fe8d11a5&category_id=7",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 100,
+    "price": 85
+   },
+   "title": "תו קנייה למאפה נאמן בשופרסל 4U: חיסכון 15%"
+  },
+  {
+   "id": "golden:shufersal-4u:mega-sport",
+   "storeId": "mega-sport",
+   "requires": [
+    "shufersal-4u"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a29b011a-1dad-4302-b338-91147c61&category_id=81",
+   "lastVerified": "2026-12-23",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2031-08-02",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a29b011a-1dad-4302-b338-91147c61&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 25,
+    "faceValue": 100.0,
+    "price": 75.0
+   },
+   "title": "תו קנייה למגה ספורט בשופרסל 4U: חיסכון 25% · בחנות בלבד"
   },
   {
    "id": "golden:everyone:leonisa:signup",
