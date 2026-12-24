@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-24T05:33:24Z",
+ "generatedAt": "2026-12-24T06:47:47Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -11376,7 +11376,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ehud_banai",
    "sourceUrl": "https://www.kupat.co.il/ehud_banai",
-   "lastVerified": "2026-12-21",
+   "lastVerified": "2026-12-23",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות אמריקן אקספרס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 39 of 45 benefit lines for this card, on 45 shows read today; other values there: 100, 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11385,7 +11385,7 @@
    "id": "kupat:cal",
    "storeId": "kupat",
    "type": "cobrand_card",
-   "title": "ללקוחות כאל: 50 ₪ הנחה לכרטיס יחיד · קונים את הכרטיס באתר כאל · במופעים נבחרים בקופת תל אביב",
+   "title": "ללקוחות CAL: 50 ₪ הנחה לכרטיס · קונים את הכרטיס באתר כאל · במופעים נבחרים בקופת תל אביב",
    "requires": [
     "cal"
    ],
@@ -11396,10 +11396,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות כאל\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 50 of 50 benefit lines for this card, on 50 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות CAL\": \"50 ש\"ח הנחה לכרטיס\". Given on 50 of 50 benefit lines for this card, on 50 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11407,7 +11407,7 @@
    "id": "kupat:diners",
    "storeId": "kupat",
    "type": "cobrand_card",
-   "title": "ללקוחות Diners: 50 ₪ הנחה לכרטיס יחיד · קונים את הכרטיס באתר Diners · במופעים נבחרים בקופת תל אביב",
+   "title": "ללקוחות Diners: 50 ₪ הנחה לכרטיס · קונים את הכרטיס באתר Diners · במופעים נבחרים בקופת תל אביב",
    "requires": [
     "diners"
    ],
@@ -11418,10 +11418,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Diners\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 46 of 46 benefit lines for this card, on 46 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Diners\": \"50 ש\"ח הנחה לכרטיס\". Given on 46 of 46 benefit lines for this card, on 46 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11440,10 +11440,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות הנוסע המתמיד FLYCARD\": \"100 ש״ח הנחה לכרטיס יחיד\". Given on 38 of 61 benefit lines for this card, on 61 shows read today; other values there: 50, 80. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות הנוסע המתמיד FLYCARD\": \"100 ש\"ח הנחה לכרטיס יחיד\". Given on 38 of 62 benefit lines for this card, on 62 shows read today; other values there: 50, 80. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11462,10 +11462,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות ישראכרט\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 66 of 67 benefit lines for this card, on 67 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות ישראכרט\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 67 of 68 benefit lines for this card, on 68 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11473,7 +11473,7 @@
    "id": "kupat:leumi",
    "storeId": "kupat",
    "type": "cobrand_card",
-   "title": "ללקוחות לאומי בונוס: 50 ₪ הנחה לכרטיס יחיד · קונים את הכרטיס באתר לאומי בונוס · במופעים נבחרים בקופת תל אביב",
+   "title": "ללקוחות לאומי בונוס: 50 ₪ הנחה לכרטיס · קונים את הכרטיס באתר לאומי בונוס · במופעים נבחרים בקופת תל אביב",
    "requires": [
     "leumi"
    ],
@@ -11484,10 +11484,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות לאומי בונוס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 60 of 60 benefit lines for this card, on 60 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות לאומי בונוס\": \"50 ש\"ח הנחה לכרטיס\". Given on 60 of 60 benefit lines for this card, on 60 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11506,9 +11506,9 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
+   "actionUrl": "https://www.kupat.co.il/ehud_banai",
+   "sourceUrl": "https://www.kupat.co.il/ehud_banai",
+   "lastVerified": "2026-12-23",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות MAX\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 63 of 64 benefit lines for this card, on 63 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11528,10 +11528,10 @@
    },
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.kupat.co.il/harel_skaat",
-   "sourceUrl": "https://www.kupat.co.il/harel_skaat",
-   "lastVerified": "2026-12-21",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Poalim Wonder\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 68 of 69 benefit lines for this card, on 69 shows read today; other values there: 70. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "actionUrl": "https://www.kupat.co.il/david_d'or",
+   "sourceUrl": "https://www.kupat.co.il/david_d'or",
+   "lastVerified": "2026-12-23",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Poalim Wonder\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 69 of 70 benefit lines for this card, on 70 shows read today; other values there: 70. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -18396,8 +18396,8 @@
    "validFrom": "2026-11-29",
    "validTo": "2027-01-02",
    "sourceUrl": "https://res.cloudinary.com/shufersal/prod/policy/Takanon_SBOX.pdf",
-   "lastVerified": "2026-12-21",
-   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261221-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
+   "lastVerified": "2026-12-23",
+   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261223-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
    "source": "shufersal-promos",
    "payment": "club_credit_card"
   },
