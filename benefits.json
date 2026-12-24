@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-24T06:47:47Z",
+ "generatedAt": "2026-12-24T06:56:21Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -23026,7 +23026,7 @@
    "requires": [
     "amdocs-card"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=58532709-49A4-4A4F-B16D-D2494C5B&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -23040,7 +23040,7 @@
     "faceValue": 100,
     "price": 85
    },
-   "title": "תו קנייה לרשת עגליס באמדוקס: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס באמדוקס: חיסכון 15%"
   },
   {
    "id": "golden:amdocs-card:agvania",
@@ -25513,7 +25513,7 @@
    "requires": [
     "amex"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://amex.style.co.il/?page=Benefit&uuid=58532709-49A4-4A4F-B16D-D2494C5B&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -25527,7 +25527,7 @@
     "faceValue": 100,
     "price": 85
    },
-   "title": "תו קנייה לרשת עגליס באמקס: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס באמקס: חיסכון 15%"
   },
   {
    "id": "golden:amex:agoda",
@@ -38425,7 +38425,7 @@
    "requires": [
     "egged-driver"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=58532709-49A4-4A4F-B16D-D2494C5B&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -38439,7 +38439,7 @@
     "faceValue": 100,
     "price": 85
    },
-   "title": "תו קנייה לרשת עגליס באגד דרייבר: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס באגד דרייבר: חיסכון 15%"
   },
   {
    "id": "golden:egged-driver:agvania",
@@ -59369,7 +59369,7 @@
    "requires": [
     "isracard"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://isracard-shop.co.il/?page=Benefit&uuid=58532709-49A4-4A4F-B16D-D2494C5B&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -59383,7 +59383,7 @@
     "faceValue": 100,
     "price": 85
    },
-   "title": "תו קנייה לרשת עגליס בישראכרט: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס בישראכרט: חיסכון 15%"
   },
   {
    "id": "golden:isracard:agoda",
@@ -65406,7 +65406,7 @@
    "requires": [
     "lifestyle"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=A67FCE3A-BB18-419D-9F94-5608BB0F&category_id=90",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -65420,7 +65420,7 @@
     "faceValue": 200,
     "price": 170
    },
-   "title": "תו קנייה לרשת עגליס בלייף סטייל: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס בלייף סטייל: חיסכון 15%"
   },
   {
    "id": "golden:lifestyle:agvania",
@@ -68702,7 +68702,7 @@
    "requires": [
     "living"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://livingclub.co.il/?page=Benefit&uuid=58532709-49A4-4A4F-B16D-D2494C5B&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -68716,7 +68716,7 @@
     "faceValue": 100,
     "price": 85
    },
-   "title": "תו קנייה לרשת עגליס בליווינג: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס בליווינג: חיסכון 15%"
   },
   {
    "id": "golden:living:agvania",
@@ -87287,7 +87287,7 @@
    "requires": [
     "tov-credit"
    ],
-   "validOnline": "no",
+   "validOnline": "yes",
    "sourceUrl": "https://tov.style.co.il/?page=Benefit&uuid=A67FCE3A-BB18-419D-9F94-5608BB0F&category_id=81",
    "lastVerified": "2026-12-24",
    "source": "golden",
@@ -87301,7 +87301,7 @@
     "faceValue": 200,
     "price": 170
    },
-   "title": "תו קנייה לרשת עגליס באשראי טוב: חיסכון 15% · בחנות בלבד"
+   "title": "תו קנייה לרשת עגליס באשראי טוב: חיסכון 15%"
   },
   {
    "id": "golden:tov-credit:ahavaktana",
