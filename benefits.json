@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T08:09:44Z",
+ "generatedAt": "2026-12-27T13:57:36Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -55758,10 +55758,7 @@
     "kind": "percent",
     "value": 10,
     "faceValue": 50.0,
-    "price": 45.0,
-    "clubPrice": 28.0,
-    "clubPerMonth": 1,
-    "pricePerMonth": 5
+    "price": 45.0
    },
    "title": "תו קנייה קרדיט למשלוחה בישראכרט TOP: חיסכון 10% · אחד בעסקה"
   },
