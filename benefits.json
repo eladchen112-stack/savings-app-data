@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-27T06:30:59Z",
+ "generatedAt": "2026-12-27T08:09:44Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -102539,24 +102539,6 @@
    "actionUrl": "https://www.kikkaboo.co.il/",
    "sourceUrl": "https://www.kikkaboo.co.il/",
    "lastVerified": "2026-12-07",
-   "source": "golden"
-  },
-  {
-   "id": "golden:everyone:kipling:signup",
-   "storeId": "kipling",
-   "type": "coupon_code",
-   "title": "12% הנחה בהרשמה, לקנייה ראשונה באתר",
-   "requires": [],
-   "discount": {
-    "kind": "percent",
-    "value": 12
-   },
-   "code": null,
-   "validOnline": "yes",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://kipling-il.co.il/memberes-terms/",
-   "sourceUrl": "https://kipling-il.co.il/memberes-terms/",
-   "lastVerified": "2026-12-11",
    "source": "golden"
   },
   {
