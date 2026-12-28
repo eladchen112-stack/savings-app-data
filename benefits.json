@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-28T06:01:25Z",
+ "generatedAt": "2026-12-28T14:01:17Z",
  "benefits": [
   {
    "id": "adif:417skincare",
@@ -20822,6 +20822,29 @@
    "title": "שובר Carter's בעדיף: חיסכון 8%"
   },
   {
+   "id": "golden:adif:castro",
+   "storeId": "castro",
+   "requires": [
+    "adif"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://adif.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://adif.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "שובר קסטרו בעדיף: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:adif:crazy-line",
    "storeId": "crazy-line",
    "requires": [
@@ -23419,7 +23442,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327&category_id=81",
@@ -23442,7 +23465,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=16",
@@ -23759,7 +23782,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=81",
@@ -23873,7 +23896,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=59a2a726-36dc-48f3-8596-1cd7eba1&category_id=16",
@@ -25987,19 +26010,19 @@
     "amex"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://amex.style.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0",
+   "sourceUrl": "https://amex.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://amex.style.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0",
+   "actionUrl": "https://amex.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0
+    "faceValue": 200.0,
+    "price": 170.0
    },
    "title": "שובר ל-CASTRO באמקס: חיסכון 15% · עד 2 בעסקה"
   },
@@ -30607,7 +30630,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-08-31",
+   "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amex.style.co.il/?page=Benefit&uuid=bf4e4017-028a-4b3d-9300-4c6a7675",
@@ -38701,6 +38724,29 @@
    "title": "תו קנייה לאתר Carter's באגד דרייבר: חיסכון 8%"
   },
   {
+   "id": "golden:egged-driver:castro",
+   "storeId": "castro",
+   "requires": [
+    "egged-driver"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CASTRO באגד דרייבר: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:egged-driver:city-bowling",
    "storeId": "city-bowling",
    "requires": [
@@ -39197,6 +39243,29 @@
     "price": 160
    },
    "title": "שובר לרשת HOME STYLE באגד דרייבר: חיסכון 20% · בחנות בלבד"
+  },
+  {
+   "id": "golden:egged-driver:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "egged-driver"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-HOODIES באגד דרייבר: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:egged-driver:il-makiage",
@@ -50352,6 +50421,29 @@
    "title": "שובר לרכישה ברשת קרביץ בiCARD: חיסכון 13% · עד 2 בעסקה"
   },
   {
+   "id": "golden:icard:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "icard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://icard.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://icard.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל- KIKO MILANO בiCARD: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:icard:kitan",
    "storeId": "kitan",
    "requires": [
@@ -51283,6 +51375,29 @@
    "title": "תו קנייה לרשת טיב טעם בiCARD: חיסכון 4% · בחנות בלבד"
   },
   {
+   "id": "golden:icard:topten",
+   "storeId": "topten",
+   "requires": [
+    "icard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://icard.style.co.il/?page=Benefit&uuid=16E5D763-504C-43BA-BA9A-06F18DFC&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://icard.style.co.il/?page=Benefit&uuid=16E5D763-504C-43BA-BA9A-06F18DFC&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-TOPTEN בiCARD: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:icard:toys-r-us",
    "storeId": "toys-r-us",
    "requires": [
@@ -51419,6 +51534,29 @@
     "price": 240
    },
    "title": "תו קניה \"ויקטורי 100%\" בiCARD: חיסכון 4%"
+  },
+  {
+   "id": "golden:icard:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "icard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://icard.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://icard.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה איב רושה בiCARD: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:icard:zer4u",
@@ -51896,6 +52034,29 @@
     "price": 440
    },
    "title": "תו קנייה לשטיחי כרמל בסוכני ביטוח: חיסכון 20% · אחד בעסקה"
+  },
+  {
+   "id": "golden:insurance-agents:carolina-lemke",
+   "storeId": "carolina-lemke",
+   "requires": [
+    "insurance-agents"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://insurance.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://insurance.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CAROLINA LEMKE בסוכני ביטוח: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:insurance-agents:carrefour",
@@ -52619,6 +52780,29 @@
     "price": 174
    },
    "title": "שובר לרכישה ברשת קרביץ בסוכני ביטוח: חיסכון 13% · עד 2 בעסקה"
+  },
+  {
+   "id": "golden:insurance-agents:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "insurance-agents"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://insurance.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://insurance.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל- KIKO MILANO בסוכני ביטוח: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:insurance-agents:kitan",
@@ -53621,6 +53805,29 @@
    "title": "שובר לטרקלין חשמל בסוכני ביטוח: חיסכון 15% · בחנות בלבד · אחד בעסקה"
   },
   {
+   "id": "golden:insurance-agents:urbanica",
+   "storeId": "urbanica",
+   "requires": [
+    "insurance-agents"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://insurance.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://insurance.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל- URBANICA בסוכני ביטוח: חיסכון 15% · בחנות בלבד"
+  },
+  {
    "id": "golden:insurance-agents:vaniglia",
    "storeId": "vaniglia",
    "requires": [
@@ -53688,6 +53895,29 @@
     "price": 240
    },
    "title": "תו קניה \"ויקטורי 100%\" בסוכני ביטוח: חיסכון 4%"
+  },
+  {
+   "id": "golden:insurance-agents:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "insurance-agents"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://insurance.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://insurance.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה איב רושה בסוכני ביטוח: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:insurance-agents:zer4u",
@@ -54241,6 +54471,32 @@
     "price": 92
    },
    "title": "שובר לאתר Carter's בישראכרט TOP: חיסכון 8%"
+  },
+  {
+   "id": "golden:isracard-top:castro",
+   "storeId": "castro",
+   "requires": [
+    "isracard-top"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר CASTRO בישראכרט TOP: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:isracard-top:childrens-place",
@@ -54867,6 +55123,32 @@
    "title": "שובר HOME STYLE בישראכרט TOP: חיסכון 20% · בחנות בלבד"
   },
   {
+   "id": "golden:isracard-top:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "isracard-top"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר HOODIES בישראכרט TOP: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:isracard-top:il-makiage",
    "storeId": "il-makiage",
    "requires": [
@@ -55042,6 +55324,32 @@
     "price": 174.0
    },
    "title": "שובר לרכישה ברשת קרביץ בישראכרט TOP: חיסכון 13% · עד 2 בעסקה"
+  },
+  {
+   "id": "golden:isracard-top:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "isracard-top"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר CASTRO בישראכרט TOP: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:isracard-top:kitan",
@@ -56138,6 +56446,29 @@
    "title": "שובר טרקלין חשמל בישראכרט TOP: חיסכון 12% · בחנות בלבד · אחד בעסקה"
   },
   {
+   "id": "golden:isracard-top:urbanica",
+   "storeId": "urbanica",
+   "requires": [
+    "isracard-top"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "שובר URBANICA בישראכרט TOP: חיסכון 15% · בחנות בלבד · עד 2 בעסקה"
+  },
+  {
    "id": "golden:isracard-top:vaniglia",
    "storeId": "vaniglia",
    "requires": [
@@ -56208,6 +56539,32 @@
     "pricePerMonth": 5
    },
    "title": "תו ויקטורי 100% בישראכרט TOP: חיסכון 4%"
+  },
+  {
+   "id": "golden:isracard-top:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "isracard-top"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://top.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר CASTRO בישראכרט TOP: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:isracard-top:zer4u",
@@ -56779,6 +57136,29 @@
    "title": "תו קנייה לאתר Carter's בישראכרט צעיר: חיסכון 8%"
   },
   {
+   "id": "golden:isracard-young:castro",
+   "storeId": "castro",
+   "requires": [
+    "isracard-young"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://young.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://young.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CASTRO בישראכרט צעיר: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:isracard-young:childrens-place",
    "storeId": "childrens-place",
    "requires": [
@@ -57344,6 +57724,29 @@
     "price": 160
    },
    "title": "שובר לרשת HOME STYLE בישראכרט צעיר: חיסכון 20% · בחנות בלבד"
+  },
+  {
+   "id": "golden:isracard-young:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "isracard-young"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://young.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://young.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-HOODIES בישראכרט צעיר: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:isracard-young:il-makiage",
@@ -64445,7 +64848,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-08-31",
+   "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.isracard-shop.co.il/?page=Benefit&uuid=bf4e4017-028a-4b3d-9300-4c6a7675&category_id=81",
@@ -65499,7 +65902,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=90",
@@ -66294,7 +66697,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=90",
@@ -66601,6 +67004,29 @@
     "price": 85
    },
    "title": "שובר טרקלין חשמל בלייף סטייל: חיסכון 15% · בחנות בלבד · אחד בעסקה"
+  },
+  {
+   "id": "golden:lifestyle:urbanica",
+   "storeId": "urbanica",
+   "requires": [
+    "lifestyle"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65&category_id=90",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=59AACD9B-4617-4AD8-9942-84295C65&category_id=90",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "שובר Urbanica בלייף סטייל: חיסכון 15% · בחנות בלבד · עד 2 בעסקה"
   },
   {
    "id": "golden:lifestyle:vaniglia",
@@ -67273,7 +67699,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingp.co.il/?page=Benefit&uuid=C5026F0E-FF19-4F46-A2AE-3C856969&category_id=81",
@@ -67444,6 +67870,29 @@
     "price": 85
    },
    "title": "שובר לג'אפן ג'אפן בליווינג פלוס: חיסכון 15% · בלי כפל מבצעים"
+  },
+  {
+   "id": "golden:living-plus:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "living-plus"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.livingp.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.livingp.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "שובר KIKO בליווינג פלוס: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living-plus:la-fleur",
@@ -67751,7 +68200,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingp.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=81",
@@ -67920,6 +68369,29 @@
     "price": 180.0
    },
    "title": "תו קנייה לטרמינל X בליווינג פלוס: חיסכון 10% · בלי כפל מבצעים"
+  },
+  {
+   "id": "golden:living-plus:topten",
+   "storeId": "topten",
+   "requires": [
+    "living-plus"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.livingp.co.il/?page=Benefit&uuid=344D032D-F87D-400A-BEE9-922F1000&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.livingp.co.il/?page=Benefit&uuid=344D032D-F87D-400A-BEE9-922F1000&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "שובר טופ-טן בליווינג פלוס: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living-plus:traklin",
@@ -68293,21 +68765,21 @@
     "living"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=d1a3b800-2316-435b-9e1d-876c3bde&category_id=81",
-   "lastVerified": "2026-12-27",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F&category_id=81",
+   "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=d1a3b800-2316-435b-9e1d-876c3bde&category_id=81",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F&category_id=81",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100,
-    "price": 85.0
+    "faceValue": 200,
+    "price": 170.0
    },
-   "title": "שובר CAROLINA LEMKE בליווינג: חיסכון 15% · עד 2 בעסקה"
+   "title": "LOVE CARD בליווינג: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living:carrefour",
@@ -68365,21 +68837,24 @@
     "living"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0&category_id=81",
-   "lastVerified": "2026-12-27",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2032-03-31",
+   "redeemUntil": "2032-02-29",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=42f304d6-4f53-45a0-8e0f-7e1e88a0&category_id=81",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100,
-    "price": 85.0
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
    },
-   "title": "שובר CASTRO בליווינג: חיסכון 15% · עד 2 בעסקה"
+   "title": "שובר CASTRO HOME בליווינג: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living:columbia",
@@ -68670,7 +69145,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327",
@@ -68696,7 +69171,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=81",
@@ -68918,6 +69393,32 @@
    "title": "שובר Extra Retail בליווינג: חיסכון 20% · בחנות בלבד"
   },
   {
+   "id": "golden:living:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "living"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר CASTRO HOME בליווינג: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:living:il-makiage",
    "storeId": "il-makiage",
    "requires": [
@@ -69012,7 +69513,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=81",
@@ -69099,21 +69600,24 @@
     "living"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
-   "lastVerified": "2026-12-27",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2032-03-31",
+   "redeemUntil": "2032-02-29",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100,
-    "price": 85
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
    },
-   "title": "שובר KIKO MILANO בליווינג: חיסכון 15% · עד 2 בעסקה"
+   "title": "שובר CASTRO HOME בליווינג: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living:kitan",
@@ -69975,6 +70479,29 @@
    "title": "שובר טיב טעם בליווינג: חיסכון 4% · בחנות בלבד"
   },
   {
+   "id": "golden:living:topten",
+   "storeId": "topten",
+   "requires": [
+    "living"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170.0
+   },
+   "title": "LOVE CARD בליווינג: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:living:toys-r-us",
    "storeId": "toys-r-us",
    "requires": [
@@ -70088,6 +70615,32 @@
     "price": 40
    },
    "title": "שובר WOLT בליווינג: חיסכון 20%"
+  },
+  {
+   "id": "golden:living:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "living"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170,
+    "clubPrice": 150,
+    "clubPerMonth": 1,
+    "pricePerMonth": 5
+   },
+   "title": "שובר CASTRO HOME בליווינג: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:living:zer4u",
@@ -84189,6 +84742,29 @@
    "title": "תו קנייה ל- CARELINE בPowerCard: חיסכון 15% · אחד בעסקה"
   },
   {
+   "id": "golden:powercard:carolina-lemke",
+   "storeId": "carolina-lemke",
+   "requires": [
+    "powercard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://powercard.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-02-29",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CAROLINA LEMKE בPowerCard: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:powercard:carrefour",
    "storeId": "carrefour",
    "requires": [
@@ -84256,6 +84832,29 @@
    },
    "title": "8% קאשבק דרך PowerBack: נכנסים לחנות מהפורטל, אחרי הרשמה",
    "notes": "אחרי הרשמה בפורטל, ורק בכניסה לחנות דרכו. הקאשבק ניתן אחרי הקנייה, למימוש ברשתות מועדון PowerCard בתוך 6 חודשים."
+  },
+  {
+   "id": "golden:powercard:castro",
+   "storeId": "castro",
+   "requires": [
+    "powercard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://powercard.style.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139&category_id=16",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=DD689793-80F5-4BB3-9E44-1DF00139&category_id=16",
+   "discount": {
+    "kind": "percent",
+    "value": 20,
+    "faceValue": 200,
+    "price": 160
+   },
+   "title": "תו קנייה ל-CASTRO HOME בPowerCard: חיסכון 20% · עד 2 בעסקה"
   },
   {
    "id": "golden:powercard:clever-publishing",
@@ -85232,7 +85831,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=81",
@@ -85932,6 +86531,29 @@
    },
    "title": "3% קאשבק דרך PowerBack: נכנסים לחנות מהפורטל, אחרי הרשמה",
    "notes": "אחרי הרשמה בפורטל, ורק בכניסה לחנות דרכו. הקאשבק ניתן אחרי הקנייה, למימוש ברשתות מועדון PowerCard בתוך 6 חודשים."
+  },
+  {
+   "id": "golden:powercard:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "powercard"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://powercard.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל- KIKO MILANO בPowerCard: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:powercard:kitan",
@@ -87252,7 +87874,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=81",
@@ -88640,7 +89262,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-08-31",
+   "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=bf4e4017-028a-4b3d-9300-4c6a7675&category_id=81",
@@ -92203,19 +92825,19 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=d1a3b800-2316-435b-9e1d-876c3bde",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C",
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=d1a3b800-2316-435b-9e1d-876c3bde",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0
+    "faceValue": 200.0,
+    "price": 170.0
    },
    "title": "שובר ל-CAROLINA LEMKE בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
@@ -92699,21 +93321,21 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
-   "lastVerified": "2026-12-27",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2",
+   "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=8cc58c42-16fe-4952-b41d-ce2cc1e6",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0
+    "faceValue": 200.0,
+    "price": 170.0
    },
-   "title": "שובר ל-KIKO MILANO בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
+   "title": "שובר ל- KIKO MILANO בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:kitan",
@@ -93446,21 +94068,21 @@
     "shufersal-4u"
    ],
    "validOnline": "yes",
-   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a54ce748-948a-4d57-aecd-30db36a7",
-   "lastVerified": "2026-12-27",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
+   "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
    "redeemUntil": "2032-03-31",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=a54ce748-948a-4d57-aecd-30db36a7",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
    "discount": {
     "kind": "percent",
     "value": 15,
-    "faceValue": 100.0,
-    "price": 85.0
+    "faceValue": 200.0,
+    "price": 170.0
    },
-   "title": "שובר ל-TOPTEN בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
+   "title": "תו קנייה LOVE CARD בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:toys-r-us",
@@ -93553,6 +94175,29 @@
     "price": 160.0
    },
    "title": "שובר לרשת ורדינון בשופרסל 4U: חיסכון 20% · בחנות בלבד"
+  },
+  {
+   "id": "golden:shufersal-4u:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "shufersal-4u"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.shufersal4u.co.il/?page=Benefit&uuid=C720AE3C-76E5-4C70-99B7-C185980F",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200.0,
+    "price": 170.0
+   },
+   "title": "תו קנייה LOVE CARD בשופרסל 4U: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:shufersal-4u:zer4u",
@@ -94522,6 +95167,29 @@
    "title": "תו קנייה ל- CARELINE באשראי טוב: חיסכון 15% · אחד בעסקה"
   },
   {
+   "id": "golden:tov-credit:carolina-lemke",
+   "storeId": "carolina-lemke",
+   "requires": [
+    "tov-credit"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://tov.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=4DAB316F-DBC5-448E-BFE2-B5857D2C&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CAROLINA LEMKE באשראי טוב: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:tov-credit:carrefour",
    "storeId": "carrefour",
    "requires": [
@@ -94850,7 +95518,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=81",
@@ -95155,6 +95823,29 @@
     "price": 174
    },
    "title": "שובר לרכישה ברשת קרביץ באשראי טוב: חיסכון 13% · עד 2 בעסקה"
+  },
+  {
+   "id": "golden:tov-credit:kiko",
+   "storeId": "kiko",
+   "requires": [
+    "tov-credit"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://tov.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=F0B49FB4-FB20-4FCB-8700-28BCE9C2&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל- KIKO MILANO באשראי טוב: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:tov-credit:kitan",
@@ -95665,7 +96356,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=81",
@@ -95951,6 +96642,29 @@
    "title": "תו קנייה לרשת טיב טעם באשראי טוב: חיסכון 4% · בחנות בלבד"
   },
   {
+   "id": "golden:tov-credit:topten",
+   "storeId": "topten",
+   "requires": [
+    "tov-credit"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://tov.style.co.il/?page=Benefit&uuid=16E5D763-504C-43BA-BA9A-06F18DFC&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=16E5D763-504C-43BA-BA9A-06F18DFC&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-TOPTEN באשראי טוב: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:tov-credit:toys-r-us",
    "storeId": "toys-r-us",
    "requires": [
@@ -96041,6 +96755,29 @@
     "price": 240
    },
    "title": "תו קניה \"ויקטורי 100%\" באשראי טוב: חיסכון 4%"
+  },
+  {
+   "id": "golden:tov-credit:yves-rocher",
+   "storeId": "yves-rocher",
+   "requires": [
+    "tov-credit"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://tov.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=043AA90B-6C24-4038-B6EC-0FBDFB9A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה איב רושה באשראי טוב: חיסכון 15% · עד 2 בעסקה"
   },
   {
    "id": "golden:tov-credit:zer4u",
@@ -99219,6 +99956,29 @@
    "title": "תו קנייה לאתר Carter's בויגן פרנדלי: חיסכון 8%"
   },
   {
+   "id": "golden:vegan-friendly:castro",
+   "storeId": "castro",
+   "requires": [
+    "vegan-friendly"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=f84560b3-faac-4d75-b193-c348e064&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-CASTRO בויגן פרנדלי: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:vegan-friendly:city-bowling",
    "storeId": "city-bowling",
    "requires": [
@@ -99435,7 +100195,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327&category_id=81",
@@ -99458,7 +100218,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=81",
@@ -99676,6 +100436,29 @@
    "title": "שובר לרשת HOME STYLE בויגן פרנדלי: חיסכון 20% · בחנות בלבד"
   },
   {
+   "id": "golden:vegan-friendly:hoodies",
+   "storeId": "hoodies",
+   "requires": [
+    "vegan-friendly"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "validTo": "2026-12-31",
+   "redeemUntil": "2032-03-31",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=CB731590-6D43-43EF-9DBE-95A7701A&category_id=81",
+   "discount": {
+    "kind": "percent",
+    "value": 15,
+    "faceValue": 200,
+    "price": 170
+   },
+   "title": "תו קנייה ל-HOODIES בויגן פרנדלי: חיסכון 15% · עד 2 בעסקה"
+  },
+  {
    "id": "golden:vegan-friendly:il-makiage",
    "storeId": "il-makiage",
    "requires": [
@@ -99730,7 +100513,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=81",
@@ -99821,7 +100604,7 @@
    "lastVerified": "2026-12-28",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-09",
+   "redeemUntil": "2031-10-19",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=59a2a726-36dc-48f3-8596-1cd7eba1&category_id=16",
