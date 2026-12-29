@@ -1,7 +1,27 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T05:58:21Z",
+ "generatedAt": "2026-12-29T08:18:26Z",
  "benefits": [
+  {
+   "id": "abraham-one-club:abraham",
+   "storeId": "abraham",
+   "type": "cobrand_card",
+   "title": "10% הנחה לחברי Abraham One בהזמנה ישירה באתר, במחיר \"Standard Rate\"",
+   "requires": [
+    "abraham-one-club"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.abraham.travel/abraham-one-club/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Joining is free of charge and with no time limit. Other rates: 5% on the 'Book More, Pay Less' rates.",
+   "source": "manual",
+   "payment": "any"
+  },
   {
    "id": "adif:417skincare",
    "storeId": "417skincare",
@@ -2688,6 +2708,26 @@
    "payment": "any"
   },
   {
+   "id": "b-unique-club:b-unique",
+   "storeId": "b-unique",
+   "type": "cobrand_card",
+   "title": "10% חוזר בנקודות לחברות מועדון בי יוניק (נקודה = 1 ₪, מימוש מ-60 נקודות)",
+   "requires": [
+    "b-unique-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.b-unique.co.il/pages/membership-terms-and-conditions",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Joining is free and for life (pages/new-club: 'ההצטרפות למועדון היא בחינם ולכל החיים'). In the shops and on the site; points are on what is actually paid.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "cal:agvania",
    "storeId": "agvania",
    "type": "prepaid_voucher",
@@ -4748,6 +4788,26 @@
    "payment": "any"
   },
   {
+   "id": "cicilya-club:cicilya",
+   "storeId": "cicilya",
+   "type": "cobrand_card",
+   "title": "2.5% חוזר בנקודות לחברות מועדון Cicilya (מימוש בקנייה מעל 250 ₪)",
+   "requires": [
+    "cicilya-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 2.5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.cicilya.co.il/policies/terms-of-service",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. The page does not say whether joining costs anything. Points valid for a year, on the site only.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "clalit-platinum:clalit-optic",
    "storeId": "clalit-optic",
    "type": "cobrand_card",
@@ -5853,6 +5913,67 @@
    "payment": "club_card"
   },
   {
+   "id": "delek:burger-king",
+   "storeId": "burger-king",
+   "type": "cobrand_card",
+   "title": "ג'ו דלק: 10% במטבעות באפליקציית ברגר קינג",
+   "requires": [
+    "delek"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "validTo": "2027-04-30",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-27",
+   "notes": "Section 4.47-4.48: orders in the Burger King app or at the branch kiosks only. From 1.5.2027 the rate drops to 5%, so validTo is the day before. Franchise branches, including Ramon, are excluded. Points (1 coin = 1 ILS) in the Delek app wallet, not a discount at the till. The wallet opens at 50 coins within a 4-month period; below that the coins are erased. Not on orders through a third party (Wolt, 10bis, Cibus) or delivery fees. Read in the club's public terms PDF 2026-12-20 (no login), rechecked weekly (pipeline/terms_check.py).",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "delek:cafe-joe",
+   "storeId": "cafe-joe",
+   "type": "cobrand_card",
+   "title": "ג'ו דלק: 10% במטבעות באתר קפה ג'ו",
+   "requires": [
+    "delek"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-27",
+   "notes": "Section 4.45-4.46: purchases on Cafe Joe's website only, not in the cafes. Points (1 coin = 1 ILS) in the Delek app wallet, not a discount at the till. The wallet opens at 50 coins within a 4-month period; below that the coins are erased. Not on orders through a third party (Wolt, 10bis, Cibus) or delivery fees. Read in the club's public terms PDF 2026-12-20 (no login), rechecked weekly (pipeline/terms_check.py).",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "delek:delek-stores",
+   "storeId": "delek-stores",
+   "type": "cobrand_card",
+   "title": "ג'ו דלק: 10% במטבעות בחנויות הנוחות של דלק",
+   "requires": [
+    "delek"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "no",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-27",
+   "notes": "Section 4.43-4.44: in the Delek app, or at the till after identifying. Not on tobacco, car wash, fruit and vegetables or newspapers; franchise stores are excluded. Points (1 coin = 1 ILS) in the Delek app wallet, not a discount at the till. The wallet opens at 50 coins within a 4-month period; below that the coins are erased. Not on orders through a third party (Wolt, 10bis, Cibus) or delivery fees. Read in the club's public terms PDF 2026-12-20 (no login), rechecked weekly (pipeline/terms_check.py).",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "diners:agvania",
    "storeId": "agvania",
    "type": "prepaid_voucher",
@@ -6386,6 +6507,26 @@
    "payment": "club_credit_card"
   },
   {
+   "id": "dream-card-vip:dyson",
+   "storeId": "dyson",
+   "type": "cobrand_card",
+   "title": "Dream Card VIP בדייסון: 15% חוזר בנקודות, בחנויות",
+   "requires": [
+    "dream-card-vip"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 15
+   },
+   "validOnline": "no",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+   "lastVerified": "2026-12-27",
+   "notes": "DYSON is a club brand in section 1.2 of the club's regulations; section 1.3: only in Dyson stores run by the Fox group, not on the Dyson website, spare parts or repairs. Points, not a discount at the till. Read in the public October 2026 PDF 2026-12-20, rechecked weekly (pipeline/terms_check.py).",
+   "source": "manual",
+   "payment": "club_credit_card"
+  },
+  {
    "id": "dream-card-vip:fox",
    "storeId": "fox",
    "type": "cobrand_card",
@@ -6423,6 +6564,26 @@
    "notes": "Checked on terminalx.com help page 2026-11-14 (first 2026-11-02): '15% צבירת נקודות מסכום התשלום בפועל'. Club benefits do not stack with other promotions (page: 'ללא כפל מבצעים'). Needs login with the club ID on the site.",
    "source": "manual",
    "payment": "club_credit_card"
+  },
+  {
+   "id": "dream-card:dyson",
+   "storeId": "dyson",
+   "type": "cobrand_card",
+   "title": "Dream Card בדייסון: 10% חוזר בנקודות, בחנויות",
+   "requires": [
+    "dream-card"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "no",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+   "lastVerified": "2026-12-27",
+   "notes": "DYSON is a club brand in section 1.2 of the club's regulations; section 1.3: only in Dyson stores run by the Fox group, not on the Dyson website, spare parts or repairs. Points, not a discount at the till. Read in the public October 2026 PDF 2026-12-20, rechecked weekly (pipeline/terms_check.py).",
+   "source": "manual",
+   "payment": "any"
   },
   {
    "id": "dream-card:terminal-x",
@@ -6607,6 +6768,26 @@
    "source": "manual"
   },
   {
+   "id": "galgonen-club:galgonen",
+   "storeId": "galgonen",
+   "type": "cobrand_card",
+   "title": "10% חוזר בנקודות לחברות מועדון גל גונן (1 ₪ = נקודה, נקודה = 0.1 ₪)",
+   "requires": [
+    "galgonen-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.galgonen.com/pages/club-member",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Free to join ('זה בחינם'); one point for each ILS; no minimum order to spend points.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "hever-credit:carrefour",
    "storeId": "carrefour",
    "type": "cobrand_card",
@@ -6679,6 +6860,26 @@
    "sourceUrl": "https://www.mcc.co.il/site/pg/st_reshet_out&p1=6020",
    "lastVerified": "2026-12-29",
    "notes": "Read on the club's own public page for this business through ClubFetcher 2026-12-10 (no login): \"5% החזר כספי לנטען\": \"קונים באתר ובסניפים עם כרטיס אשראי \"חבר\" ומקבלים 5% החזר כספי מסך הקנייה לכרטיס נטען לבחירה!\". The money comes back to a Hever loaded card, so it is not a discount at the till (points_percent). More details (a possible cap) are only on the club's home page, behind its login. Given at billing to a Hever credit card only: the club's index says \"ההנחות ינתנו לעמית במעמד חיוב כרטיס אשראי \"חבר\" בלבד!\". Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "source": "manual",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "hever-credit:saronaparking",
+   "storeId": "saronaparking",
+   "type": "cobrand_card",
+   "title": "15% הנחה בחניון שרונה במעמד החיוב, בכרטיס אשראי של מועדון חבר",
+   "requires": [
+    "hever-credit"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "validOnline": "no",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://saronaparking.co.il/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the car park's own home page 2026-12-20. The Hever credit card, taken off at billing; the loaded card on the same page is another row.",
    "source": "manual",
    "payment": "club_credit_card"
   },
@@ -11111,6 +11312,26 @@
    "source": "manual"
   },
   {
+   "id": "kipling-club:kipling",
+   "storeId": "kipling",
+   "type": "cobrand_card",
+   "title": "12% הנחה קבועה באתר לחברי מועדון קיפלינג (ממחיר מלא, בלי כפל מבצעים)",
+   "requires": [
+    "kipling-club"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 12
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://kipling-il.co.il/members-club/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Free to join as of the terms of February 2026 (10.1). Off the full price, not together with sales, coupons or vouchers (6.1-6.2).",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "kupat:amex",
    "storeId": "kupat",
    "type": "cobrand_card",
@@ -11127,8 +11348,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות אמריקן אקספרס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 37 of 43 benefit lines for this card, on 43 shows read today; other values there: 100, 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות אמריקן אקספרס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 36 of 43 benefit lines for this card, on 43 shows read today; other values there: 100, 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11149,8 +11370,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות כאל\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 47 of 47 benefit lines for this card, on 47 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות כאל\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 48 of 48 benefit lines for this card, on 48 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11171,8 +11392,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Diners\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 43 of 43 benefit lines for this card, on 43 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Diners\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 44 of 44 benefit lines for this card, on 44 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11193,8 +11414,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/itay_levi",
    "sourceUrl": "https://www.kupat.co.il/itay_levi",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות הנוסע המתמיד FLYCARD\": \"100 ש\"ח הנחה לכרטיס יחיד\". Given on 35 of 59 benefit lines for this card, on 59 shows read today; other values there: 50, 80. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות הנוסע המתמיד FLYCARD\": \"100 ש\"ח הנחה לכרטיס יחיד\". Given on 36 of 61 benefit lines for this card, on 61 shows read today; other values there: 50, 80. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11215,8 +11436,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות ישראכרט\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 61 of 62 benefit lines for this card, on 62 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות ישראכרט\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 63 of 64 benefit lines for this card, on 64 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11237,8 +11458,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות לאומי בונוס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 56 of 56 benefit lines for this card, on 56 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות לאומי בונוס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 57 of 57 benefit lines for this card, on 57 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11259,8 +11480,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות MAX\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 61 of 62 benefit lines for this card, on 61 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות MAX\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 59 of 60 benefit lines for this card, on 59 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11281,10 +11502,30 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-26",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Poalim Wonder\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 63 of 64 benefit lines for this card, on 64 shows read today; other values there: 70. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-28",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Poalim Wonder\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 65 of 66 benefit lines for this card, on 66 shows read today; other values there: 70. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
+  },
+  {
+   "id": "labass-club:labass",
+   "storeId": "labass",
+   "type": "cobrand_card",
+   "title": "5% חוזר בנקודות לחברי Labass Club (כל 100 נקודות = קופון של 5 ₪)",
+   "requires": [
+    "labass-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.labass.co.il/pages/%D7%9E%D7%91%D7%A6%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%91%D7%90%D7%AA%D7%A8",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. One point for each ILS. Joining is free unless stated otherwise (terms, 49.2).",
+   "source": "manual",
+   "payment": "any"
   },
   {
    "id": "lahav-card:aroma",
@@ -13952,6 +14193,26 @@
    "payment": "any"
   },
   {
+   "id": "maluwilz-club:maluwilz",
+   "storeId": "maluwilz",
+   "type": "cobrand_card",
+   "title": "10% חוזר בנקודות ללקוחות רשומות של MALU WILZ (נקודה = 1 ₪, מימוש מ-50 נקודות)",
+   "requires": [
+    "maluwilz-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.maluwilz-israel.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%95%d7%91%d7%95%d7%aa/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. The page does not say whether joining costs anything; an account on the site is enough.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "meuhedet-shia:freefit",
    "storeId": "freefit",
    "type": "cobrand_card",
@@ -14475,6 +14736,27 @@
    "sourceUrl": "https://www.mizrahi-tefahot.co.il/hacartis/culture/zoa/",
    "lastVerified": "2026-12-29",
    "notes": "Read on the public Mizrahi-Tefahot page 2026-12-09 through ClubFetcher (no login): '10% הנחה'. Eligibility: 'בכפוף לביצוע עסקאות בכרטיס בסכום של 1,500 ₪ בחודש הקלנדרי הקודם'. Paid with a Mizrahi-Tefahot credit card ('התשלום ... באמצעות הכרטיס של מזרחי טפחות'). Fixed discount of the bank's card club, given at billing when paying with the card. The page does not say whether the discount is given on the site or only at the box office or by phone, so validOnline stays unknown. Site-level: the page names the venue, not single shows. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "source": "manual",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "mizrahi:daka90",
+   "storeId": "daka90",
+   "type": "cobrand_card",
+   "title": "1% הנחה על חבילות נופש בהדקה ה-90, בכרטיס מזרחי טפחות (רק דרך הקישור בעמוד הבנק)",
+   "requires": [
+    "mizrahi"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 1
+   },
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.mizrahi-tefahot.co.il/hacartis/culture/daka-90/",
+   "sourceUrl": "https://www.mizrahi-tefahot.co.il/hacartis/culture/daka-90/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the bank's public club page 2026-12-20. Only for buyers who enter through the Mizrahi-Tefahot club's link; only the holiday packages listed on the site.",
    "source": "manual",
    "payment": "club_credit_card"
   },
@@ -15176,6 +15458,86 @@
    "notes": "Read on the public Mizrahi-Tefahot page 2026-12-09 through ClubFetcher (no login): '7% הנחה'. Eligibility: 'בכפוף לביצוע עסקאות בכרטיס בסכום של 1,500 ₪ בחודש הקלנדרי הקודם'. Paid with a Mizrahi-Tefahot credit card ('התשלום ... באמצעות הכרטיס של מזרחי טפחות'). Fixed discount of the bank's card club, given at billing when paying with the card. The page does not say whether the discount is given on the site or only at the box office or by phone, so validOnline stays unknown. Site-level: the page names the venue, not single shows. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
    "source": "manual",
    "payment": "club_credit_card"
+  },
+  {
+   "id": "netaefrati-club:netaefrati",
+   "storeId": "netaefrati",
+   "type": "cobrand_card",
+   "title": "5% חוזר בקרדיט לחברות מועדון נטע אפרתי (בתוקף 3 חודשים)",
+   "requires": [
+    "netaefrati-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.netaefrati.com/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Free to join ('ההצטרפות למועדון היא ללא עלות'). The credit expires 3 months after it is earned.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "netaefrati-join:netaefrati",
+   "storeId": "netaefrati",
+   "type": "coupon_code",
+   "title": "50 ₪ הנחה בקנייה מעל 199 ₪ למצטרפות חדשות למועדון נטע אפרתי (חינם, 7 ימים מההצטרפות)",
+   "requires": [],
+   "discount": {
+    "kind": "fixed",
+    "value": 50,
+    "minSpend": 199
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.netaefrati.com/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
+   "sourceUrl": "https://www.netaefrati.com/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
+   "lastVerified": "2026-12-29",
+   "notes": "Read in the club's public terms 2026-12-20, section 3. Once, for a new member; joining is free.",
+   "source": "manual"
+  },
+  {
+   "id": "onlys-club:onlys",
+   "storeId": "onlys",
+   "type": "cobrand_card",
+   "title": "10% חוזר בנקודות לחברי מועדון אונליז (10 נקודות = 1 ₪, מימוש מ-500 נקודות)",
+   "requires": [
+    "onlys-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.onlys.co.il/clubTerms.html",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. Anyone who registers on the site is a member automatically (terms); no fee is mentioned. One point for each ILS at the first level, 1.5 and 2 at the higher ones. No points when paying with a Hever card.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "originals-club:originals",
+   "storeId": "originals",
+   "type": "cobrand_card",
+   "title": "10% הנחה על מותגים נבחרים ו-5% על Birkenstock לחברי מועדון האתר של אוריג'ינלס",
+   "requires": [
+    "originals-club"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%90%D7%AA%D7%A8-%D7%90%D7%95%D7%A8%D7%99%D7%92%D7%99%D7%A0%D7%9C%D7%A1",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. The site's own club is free ('החברות במועדון הינה ללא עלות'); the branches have another club, for 45 ILS a year. Off the price before any sale; not in end-of-season sales, limited editions or special launches.",
+   "source": "manual",
+   "payment": "any"
   },
   {
    "id": "pais-plus:4chef",
@@ -16284,6 +16646,28 @@
    "source": "manual"
   },
   {
+   "id": "pais-plus:ofran",
+   "storeId": "ofran",
+   "type": "coupon_code",
+   "title": "10% הנחה על השכרת רכב בחו\"ל באופרן, דרך קישור שנשלח מאתר פיס פלוס",
+   "requires": [
+    "pais-plus"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "validTo": "2027-12-31",
+   "actionUrl": "https://paisplus.co.il/product/33771",
+   "sourceUrl": "https://paisplus.co.il/product/33771",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the public paisplus.co.il page 2026-12-20 (no login). Free to order on the club site, which texts a link to Ofran's site for members; the prices there already include the 10%. New bookings only, not with other offers, not on the optional excess cover. The page data ends the offer on 31/12/2027.",
+   "source": "manual"
+  },
+  {
    "id": "pais-plus:optica-halperin",
    "storeId": "optica-halperin",
    "type": "prepaid_voucher",
@@ -16860,6 +17244,66 @@
    "source": "manual"
   },
   {
+   "id": "paz:pizza-hut",
+   "storeId": "pizza-hut",
+   "type": "cobrand_card",
+   "title": "10% כסף לארנק yellow, רק בכניסה לאתר פיצה האט דרך אפליקציית yellow",
+   "requires": [
+    "paz"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on Paz's public Yellow club terms page 2026-12-20 (no login). Only when the member opens the Pizza Hut site through the yellow app. Not on delivery fees; credited within 3 business days. The wallet keeps a quarter's accrual only if it reaches at least 50 ILS in that quarter, with a cap of 1,000 ILS a quarter. Not on sums paid with bit, coupons or vouchers. Cashback, not a discount at the till.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "paz:super-pharm",
+   "storeId": "super-pharm",
+   "type": "cobrand_card",
+   "title": "5% כסף לארנק yellow, רק בכניסה לאתר סופר-פארם דרך אפליקציית yellow",
+   "requires": [
+    "paz"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on Paz's public Yellow club terms page 2026-12-20 (no login). Only when the member opens the Super-Pharm online site through the yellow app. Not on prescription drugs or delivery fees; credited by the 10th of the next month. The wallet keeps a quarter's accrual only if it reaches at least 50 ILS in that quarter, with a cap of 1,000 ILS a quarter. Not on sums paid with bit, coupons or vouchers. Cashback, not a discount at the till.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "paz:yellow",
+   "storeId": "yellow",
+   "type": "cobrand_card",
+   "title": "10% כסף לארנק yellow על מזון ומשקה בחנויות yellow, בהזדהות באפליקציה",
+   "requires": [
+    "paz"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "validOnline": "no",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on Paz's public Yellow club terms page 2026-12-20 (no login). Food and drink only (not tobacco, alcohol or non-food), paid in the app, or in cash after identifying with it. The wallet keeps a quarter's accrual only if it reaches at least 50 ILS in that quarter, with a cap of 1,000 ILS a quarter. Not on sums paid with bit, coupons or vouchers. Cashback, not a discount at the till.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "poalim:cameri",
    "storeId": "cameri",
    "type": "prepaid_voucher",
@@ -17380,6 +17824,46 @@
    "payment": "any"
   },
   {
+   "id": "ruzilia-club:ruzilia",
+   "storeId": "ruzilia",
+   "type": "cobrand_card",
+   "title": "6% חוזר בנקודות לחברי CLUB-RUZI (נקודה על כל 1 ₪, שווה 6 אגורות)",
+   "requires": [
+    "ruzilia-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 6
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://ruzilia.co.il/terms/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. The page does not say whether joining costs anything. Points are turned into site credit in the personal area.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "salomon-club:salomon",
+   "storeId": "salomon",
+   "type": "cobrand_card",
+   "title": "5% חוזר בנקודות לחברי מועדון סלומון (כל 20 ₪ = נקודה של 1 ₪, מימוש בקנייה מ-200 ₪)",
+   "requires": [
+    "salomon-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://salomonsports.co.il/membersclub/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own public page 2026-12-20. No fee is charged as of the terms of March 2026 (10.1). Points are valid for a year and are spent on a purchase of 200 ILS or more.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
    "id": "senior:beit-lessin",
    "storeId": "beit-lessin",
    "type": "cobrand_card",
@@ -17597,6 +18081,26 @@
    "lastVerified": "2026-12-29",
    "notes": "Read on the public Shelach (yours.co.il) product page 2026-12-10 through ClubFetcher (no login), product 24254: 'תו קנייה בשווי 300 ₪ לרכישה ברשת חנויות אופטיקה הלפרין', member price 169 ₪ (monthly entitlement), price after it 203 ₪, regular price 300 ₪. Terms as printed: 'כולל כפל מבצעים והנחות. בהינתן מבצעים והנחות בחנויות הרשת, מימוש תו זה יחול על מבצע אחד בלבד, לבחירת הלקוח. ניתן לפצל את התו למספר רכישות. ניתן לממש תו אחד בכל הזמנה. ניתן למימוש בסניפים. לא ניתן למימוש באתר. לא ניתן למימוש בסניף האאוטלט ובסניף יכין סנטר בפתח תקווה. לא ניתן לקנות משקפי שמש של דה כהן ומאסטר אוהד. לא ניתן למימוש ברכישת משקפי שמש רייבאן, תמיסות ועדשות מגע. לא ניתן למימוש יחד עם קופון / קוד הטבה אחר ככל שיינתן. התו לא ניתן להמרה למזומן ולא יינתן עודף ו/או החזר כספי על יתרת התו לאחר ניצול חלקי.'. Branches only as the page says. Redeem within: '60 חודשים מיום הרכישה'. Bought on the club site (the club's own members, login there is the user's); the code is typed on the terminal at the shop. The page gives no buy-until date ('עד גמר המלאי'). price is the price after the member entitlement, clubPrice the member price; how many member-price vouchers a month is not on the page, so clubPerMonth is left out. Not confirmed nightly (no PAGE_QUOTES reader for this page yet).",
    "source": "manual"
+  },
+  {
+   "id": "shoofra-club:shoofra",
+   "storeId": "shoofra",
+   "type": "cobrand_card",
+   "title": "7% הנחה על נעליים ותיקים לחברי מועדון שופרא",
+   "requires": [
+    "shoofra-club"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 7
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.shoofra.co.il/club/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the shop's own club page 2026-12-20. Free to join, from the first purchase, all year. The page gives 7% or a members-only sale instead; in a sale period the 7% comes off the price after the sale. Not on outlet and second-hand items. Needs logging in on the site or identifying in the shop.",
+   "source": "manual",
+   "payment": "any"
   },
   {
    "id": "shufersal-4u:417skincare",
@@ -18103,8 +18607,8 @@
    "validFrom": "2026-11-29",
    "validTo": "2027-01-02",
    "sourceUrl": "https://res.cloudinary.com/shufersal/prod/policy/Takanon_SBOX.pdf",
-   "lastVerified": "2026-12-26",
-   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261226-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
+   "lastVerified": "2026-12-28",
+   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261228-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
    "source": "shufersal-promos",
    "payment": "club_credit_card"
   },
@@ -18185,6 +18689,26 @@
    "sourceUrl": "https://www.spotify.com/il-he/student/",
    "lastVerified": "2026-12-19",
    "notes": "Read on Spotify's own public student page for Israel 2026-12-10 through ClubFetcher (no login): 'סטודנטים נהנים ממינוי Premium בחינם למשך חודש'; 'רק 12.90 ₪ לחודש לאחר מכן. ניתן לבטל בכל עת.'; 'המבצע זמין רק לסטודנטים שרשומים במוסדות אקדמיים מוכרים שעוד לא התנסו ב-Premium'. Redemption as worded: the page is the sign-up page itself ('מינוי Premium'). Eligibility is enrolment at a recognised academic institution, which Spotify checks through the outside service SheerID (as the reader found on the page), not a specific student card. The page states no regular price, so no percent: a product price per month. Not confirmed nightly. Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
+   "source": "manual",
+   "payment": "any"
+  },
+  {
+   "id": "tiv-club:tiv-taam",
+   "storeId": "tiv-taam",
+   "type": "cobrand_card",
+   "title": "TivClub: 3% במטבעות, בסניפים ובאתר (בקנייה של 300 ₪ ומעלה בחודש)",
+   "requires": [
+    "tiv-club"
+   ],
+   "discount": {
+    "kind": "points_percent",
+    "value": 3
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://public-cdn-prd.self-point.com/retailers/1062/resources/1778596002975-0.7776635575547133.pdf",
+   "lastVerified": "2026-12-20",
+   "notes": "Read in the club's public terms PDF (linked from tivtaam.co.il) 2026-12-20, rechecked weekly (pipeline/terms_check.py). Coins of 3% of the final sum, for a member identified by phone number in the branches and on the site; spent from 9 points. A calendar month with less than 300 ILS of purchases erases that month's coins. Kibbutz Mizra members get 2%, and some older clubs accrue nothing. Not through Ten Bis.",
    "source": "manual",
    "payment": "any"
   },
@@ -19033,6 +19557,28 @@
    "source": "manual"
   },
   {
+   "id": "tov:ofran",
+   "storeId": "ofran",
+   "type": "coupon_code",
+   "title": "10% הנחה על השכרת רכב בחו\"ל באופרן, דרך קישור שנשלח מאתר מועדון טוב",
+   "requires": [
+    "tov"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "validTo": "2027-12-31",
+   "actionUrl": "https://tovplus.org.il/product/33771",
+   "sourceUrl": "https://tovplus.org.il/product/33771",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the public tovplus.org.il page 2026-12-20 (no login). Free to order on the club site, which texts a link to Ofran's site for members; the prices there already include the 10%. New bookings only, not with other offers, not on the optional excess cover.",
+   "source": "manual"
+  },
+  {
    "id": "tov:optica-halperin",
    "storeId": "optica-halperin",
    "type": "prepaid_voucher",
@@ -19391,6 +19937,26 @@
    "sourceUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=49f2a78d-67eb-47f7-9717-10f31cfd",
    "lastVerified": "2026-12-29",
    "notes": "Read on the club's public page 2026-12-19 through ClubFetcher (no login): 'שווי הטבה ₪ 50', 'מחיר מוזל ₪ 39', 'לרכישה עד 31.12.2026', 'זכאות עד 5 שוברים לחודש קלנדרי'. Redemption as worded: 'במימוש השובר באתר מובילנד יגבו דמי כירטוס מקוונים'. Bought on the club site (the club's own members, login there is the user's); the code is typed on the cinema's site at checkout, online booking adds the cinema's service fee.",
+   "source": "manual"
+  },
+  {
+   "id": "wish-club:impress",
+   "storeId": "impress",
+   "type": "coupon_code",
+   "title": "50 ₪ הנחה בקנייה מעל 400 ₪ למצטרפים חדשים למועדון WISH",
+   "requires": [],
+   "discount": {
+    "kind": "fixed",
+    "value": 50,
+    "minSpend": 400
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://impress-stores.co.il/wishclub/",
+   "sourceUrl": "https://impress-stores.co.il/wish-club-terms/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read in the club's public terms 2026-12-20, section 4.1.1. Once, when joining, on a purchase of 400 ILS or more; the coupon waits at the site's checkout. Not together with other offers; some categories are excluded.",
    "source": "manual"
   },
   {
@@ -20172,24 +20738,6 @@
    "notes": "Read on the public Yoter business page 2026-12-10 through ClubFetcher (no login). The page lists '7% הנחה ניתנת במעמד החיוב למשלמים בכרטיס אשראי 'יותר' בלבד'. A fixed discount given at billing when paying with the Yoter credit card (a card for soldiers in compulsory service, issued by the banks listed on the club's site). The page does not say whether the website counts, so validOnline is unknown. Not confirmed nightly (no PAGE_QUOTES reader for this page yet).",
    "source": "manual",
    "payment": "club_credit_card"
-  },
-  {
-   "id": "golden:abraham-one-club:abraham",
-   "storeId": "abraham",
-   "requires": [
-    "abraham-one-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.abraham.travel/abraham-one-club/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "title": "Abraham One: 10% הנחה",
-   "payment": "any"
   },
   {
    "id": "golden:adif:afrodita",
@@ -30719,24 +31267,6 @@
    "payment": "any"
   },
   {
-   "id": "golden:b-unique-club:b-unique",
-   "storeId": "b-unique",
-   "requires": [
-    "b-unique-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.b-unique.co.il/pages/membership-terms-and-conditions",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "בי יוניק: 10% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:burgers-bar-club:burgers-bar",
    "storeId": "burgers-bar",
    "requires": [
@@ -34721,24 +35251,6 @@
    "title": "שובר ZER4U בקמפוס: חיסכון 17% · בחנות בלבד"
   },
   {
-   "id": "golden:cicilya-club:cicilya",
-   "storeId": "cicilya",
-   "requires": [
-    "cicilya-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.cicilya.co.il/policies/terms-of-service",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 2.5
-   },
-   "title": "Cicilya: 2.5% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:clal-pay:ace",
    "storeId": "ace",
    "requires": [
@@ -36288,61 +36800,6 @@
    "payment": "any"
   },
   {
-   "id": "golden:delek:burger-king",
-   "storeId": "burger-king",
-   "requires": [
-    "delek"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
-   "lastVerified": "2026-12-20",
-   "source": "golden",
-   "validTo": "2027-04-30",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "דלק: 10% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:delek:cafe-joe",
-   "storeId": "cafe-joe",
-   "requires": [
-    "delek"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
-   "lastVerified": "2026-12-20",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "דלק: 10% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:delek:delek-stores",
-   "storeId": "delek-stores",
-   "requires": [
-    "delek"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
-   "lastVerified": "2026-12-20",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "דלק: 10% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:delta-plus:bath-and-body-works",
    "storeId": "bath-and-body-works",
    "requires": [
@@ -37709,24 +38166,6 @@
    "payment": "club_credit_card"
   },
   {
-   "id": "golden:dream-card-vip:dyson",
-   "storeId": "dyson",
-   "requires": [
-    "dream-card-vip"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
-   "lastVerified": "2026-12-20",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 15
-   },
-   "title": "Dream Card VIP: 15% בנקודות",
-   "payment": "club_credit_card"
-  },
-  {
    "id": "golden:dream-card-vip:flying-tiger",
    "storeId": "flying-tiger",
    "requires": [
@@ -37987,24 +38426,6 @@
    "validOnline": "unknown",
    "sourceUrl": "https://www.dreamcard.co.il/about",
    "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "Dream Card: 10% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:dream-card:dyson",
-   "storeId": "dyson",
-   "requires": [
-    "dream-card"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
-   "lastVerified": "2026-12-20",
    "source": "golden",
    "type": "cobrand_card",
    "discount": {
@@ -40811,24 +41232,6 @@
    "title": "ארנק נטען Beyond רשתות מזון (swish): 5% הנחה בטעינה"
   },
   {
-   "id": "golden:galgonen-club:galgonen",
-   "storeId": "galgonen",
-   "requires": [
-    "galgonen-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.galgonen.com/pages/club-member",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "גל גונן: 10% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:hayotzer-club:hayotzerwine",
    "storeId": "hayotzerwine",
    "requires": [
@@ -43220,24 +43623,6 @@
     "value": 5
    },
    "title": "אשראי חבר: 5% הנחה",
-   "payment": "club_credit_card"
-  },
-  {
-   "id": "golden:hever-credit:saronaparking",
-   "storeId": "saronaparking",
-   "requires": [
-    "hever-credit"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://saronaparking.co.il/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 15
-   },
-   "title": "אשראי חבר: 15% הנחה",
    "payment": "club_credit_card"
   },
   {
@@ -65281,42 +65666,6 @@
    "title": "שובר ZER4U בישראכרט: חיסכון 17% · בחנות בלבד"
   },
   {
-   "id": "golden:kipling-club:kipling",
-   "storeId": "kipling",
-   "requires": [
-    "kipling-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://kipling-il.co.il/members-club/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 12
-   },
-   "title": "קיפלינג: 12% הנחה",
-   "payment": "any"
-  },
-  {
-   "id": "golden:labass-club:labass",
-   "storeId": "labass",
-   "requires": [
-    "labass-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.labass.co.il/pages/%D7%9E%D7%91%D7%A6%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%91%D7%90%D7%AA%D7%A8",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 5
-   },
-   "title": "לאבאס: 5% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:lahav-card:agadir",
    "storeId": "agadir",
    "requires": [
@@ -71092,24 +71441,6 @@
    "payment": "any"
   },
   {
-   "id": "golden:maluwilz-club:maluwilz",
-   "storeId": "maluwilz",
-   "requires": [
-    "maluwilz-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.maluwilz-israel.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%95%d7%91%d7%95%d7%aa/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "MALU WILZ: 10% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:max-giftcard:ace",
    "storeId": "ace",
    "requires": [
@@ -76857,24 +77188,6 @@
    "title": "תו דיגיטלי Mercantile First: 20% הנחה בטעינה"
   },
   {
-   "id": "golden:mizrahi:daka90",
-   "storeId": "daka90",
-   "requires": [
-    "mizrahi"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.mizrahi-tefahot.co.il/hacartis/culture/daka-90/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 1
-   },
-   "title": "מזרחי טפחות: 1% הנחה",
-   "payment": "club_credit_card"
-  },
-  {
    "id": "golden:mizrahi:kitan",
    "storeId": "kitan",
    "requires": [
@@ -76908,24 +77221,6 @@
     "value": 5
    },
    "title": "NB Club: 5% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:netaefrati-club:netaefrati",
-   "storeId": "netaefrati",
-   "requires": [
-    "netaefrati-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.netaefrati.com/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 5
-   },
-   "title": "נטע אפרתי: 5% בנקודות",
    "payment": "any"
   },
   {
@@ -80602,42 +80897,6 @@
    "notes": "אחרי הרשמה בפורטל, ורק בכניסה לחנות דרכו. הכסף חוזר אחרי הקנייה, לא בקופה."
   },
   {
-   "id": "golden:onlys-club:onlys",
-   "storeId": "onlys",
-   "requires": [
-    "onlys-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.onlys.co.il/clubTerms.html",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "אונליז: 10% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:originals-club:originals",
-   "storeId": "originals",
-   "requires": [
-    "originals-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%90%D7%AA%D7%A8-%D7%90%D7%95%D7%A8%D7%99%D7%92%D7%99%D7%A0%D7%9C%D7%A1",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 5
-   },
-   "title": "אוריג'ינלס: 5% הנחה",
-   "payment": "any"
-  },
-  {
    "id": "golden:otsar-hahayal:adidas",
    "storeId": "adidas",
    "requires": [
@@ -82417,25 +82676,6 @@
    "title": "תו נטען רשתות מזון: 7.5% הנחה בטעינה"
   },
   {
-   "id": "golden:pais-plus:ofran",
-   "storeId": "ofran",
-   "requires": [
-    "pais-plus"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://paisplus.co.il/product/33771",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "validTo": "2027-12-31",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "title": "פיס פלוס: 10% הנחה",
-   "payment": "any"
-  },
-  {
    "id": "golden:pais-plus:olympia",
    "storeId": "olympia",
    "requires": [
@@ -83263,24 +83503,6 @@
    "payment": "any"
   },
   {
-   "id": "golden:paz:pizza-hut",
-   "storeId": "pizza-hut",
-   "requires": [
-    "paz"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.paz.co.il/content/termsclub",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "פז: 10% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:paz:super-dosh",
    "storeId": "super-dosh",
    "requires": [
@@ -83317,24 +83539,6 @@
    "payment": "any"
   },
   {
-   "id": "golden:paz:super-pharm",
-   "storeId": "super-pharm",
-   "requires": [
-    "paz"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.paz.co.il/content/termsclub",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 5
-   },
-   "title": "פז: 5% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:paz:super-yuda",
    "storeId": "super-yuda",
    "requires": [
@@ -83368,24 +83572,6 @@
     "value": 5
    },
    "title": "פז: 5% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:paz:yellow",
-   "storeId": "yellow",
-   "requires": [
-    "paz"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://www.paz.co.il/content/termsclub",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 10
-   },
-   "title": "פז: 10% בנקודות",
    "payment": "any"
   },
   {
@@ -89837,42 +90023,6 @@
    "title": "תו קנייה לרשת ZER4U בPowerCard: חיסכון 17% · בחנות בלבד"
   },
   {
-   "id": "golden:ruzilia-club:ruzilia",
-   "storeId": "ruzilia",
-   "requires": [
-    "ruzilia-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://ruzilia.co.il/terms/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 6
-   },
-   "title": "רוזיליה: 6% בנקודות",
-   "payment": "any"
-  },
-  {
-   "id": "golden:salomon-club:salomon",
-   "storeId": "salomon",
-   "requires": [
-    "salomon-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://salomonsports.co.il/membersclub/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 5
-   },
-   "title": "סלומון: 5% בנקודות",
-   "payment": "any"
-  },
-  {
    "id": "golden:shelach:4chef",
    "storeId": "4chef",
    "requires": [
@@ -93007,24 +93157,6 @@
    "title": "תו קניה לרשת החנויות ZER4U בשלך: חיסכון 22% · בחנות בלבד"
   },
   {
-   "id": "golden:shoofra-club:shoofra",
-   "storeId": "shoofra",
-   "requires": [
-    "shoofra-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://www.shoofra.co.il/club/",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 7
-   },
-   "title": "שופרא: 7% הנחה",
-   "payment": "any"
-  },
-  {
    "id": "golden:shufersal-4u:afrodita",
    "storeId": "afrodita",
    "requires": [
@@ -95396,24 +95528,6 @@
     "value": 5
    },
    "title": "טבע קסטל: 5% הנחה",
-   "payment": "any"
-  },
-  {
-   "id": "golden:tiv-club:tiv-taam",
-   "storeId": "tiv-taam",
-   "requires": [
-    "tiv-club"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://public-cdn-prd.self-point.com/retailers/1062/resources/1778596002975-0.7776635575547133.pdf",
-   "lastVerified": "2026-12-20",
-   "source": "golden",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "points_percent",
-    "value": 3
-   },
-   "title": "טיב טעם: 3% בנקודות",
    "payment": "any"
   },
   {
@@ -99122,25 +99236,6 @@
     "clubPrice": 170.0
    },
    "title": "תו קנייה בשווי 200 ₪ לרשת החנויות ניצת הדובדבן בטוב: חיסכון 5%"
-  },
-  {
-   "id": "golden:tov:ofran",
-   "storeId": "ofran",
-   "requires": [
-    "tov"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://tovplus.org.il/product/33771",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "validTo": "2027-12-31",
-   "type": "cobrand_card",
-   "discount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "title": "טוב: 10% הנחה",
-   "payment": "any"
   },
   {
    "id": "golden:tov:olympia",
@@ -104511,6 +104606,477 @@
    "sourceUrl": "https://yvesrocher.co.il/",
    "lastVerified": "2026-11-08",
    "source": "golden"
+  },
+  {
+   "id": "golden:abraham-one-club:abraham",
+   "storeId": "abraham",
+   "requires": [
+    "abraham-one-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.abraham.travel/abraham-one-club/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "title": "Abraham One: 10% הנחה",
+   "payment": "any"
+  },
+  {
+   "id": "golden:b-unique-club:b-unique",
+   "storeId": "b-unique",
+   "requires": [
+    "b-unique-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.b-unique.co.il/pages/membership-terms-and-conditions",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "בי יוניק: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:cicilya-club:cicilya",
+   "storeId": "cicilya",
+   "requires": [
+    "cicilya-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.cicilya.co.il/policies/terms-of-service",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 2.5
+   },
+   "title": "Cicilya: 2.5% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:delek:burger-king",
+   "storeId": "burger-king",
+   "requires": [
+    "delek"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "validTo": "2027-04-30",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "דלק: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:delek:cafe-joe",
+   "storeId": "cafe-joe",
+   "requires": [
+    "delek"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "דלק: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:delek:delek-stores",
+   "storeId": "delek-stores",
+   "requires": [
+    "delek"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://delek.co.il/wp-content/uploads/2026/12/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%94%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA-%D7%92%D7%95-%D7%93%D7%9C%D7%A7.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "דלק: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:dream-card-vip:dyson",
+   "storeId": "dyson",
+   "requires": [
+    "dream-card-vip"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 15
+   },
+   "title": "Dream Card VIP: 15% בנקודות",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "golden:dream-card:dyson",
+   "storeId": "dyson",
+   "requires": [
+    "dream-card"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.dreamcard.co.il/media/th1cmnc0/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%A8%D7%99%D7%9D-%D7%A7%D7%90%D7%A8%D7%93-%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8-26-%D7%9E%D7%95%D7%A0%D7%92%D7%A9.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "Dream Card: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:galgonen-club:galgonen",
+   "storeId": "galgonen",
+   "requires": [
+    "galgonen-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.galgonen.com/pages/club-member",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "גל גונן: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:hever-credit:saronaparking",
+   "storeId": "saronaparking",
+   "requires": [
+    "hever-credit"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://saronaparking.co.il/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "title": "אשראי חבר: 15% הנחה",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "golden:kipling-club:kipling",
+   "storeId": "kipling",
+   "requires": [
+    "kipling-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://kipling-il.co.il/members-club/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 12
+   },
+   "title": "קיפלינג: 12% הנחה",
+   "payment": "any"
+  },
+  {
+   "id": "golden:labass-club:labass",
+   "storeId": "labass",
+   "requires": [
+    "labass-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.labass.co.il/pages/%D7%9E%D7%91%D7%A6%D7%A2%D7%99%D7%9D-%D7%95%D7%94%D7%98%D7%91%D7%95%D7%AA-%D7%91%D7%90%D7%AA%D7%A8",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "title": "לאבאס: 5% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:maluwilz-club:maluwilz",
+   "storeId": "maluwilz",
+   "requires": [
+    "maluwilz-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.maluwilz-israel.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%aa-%d7%95%d7%aa%d7%a9%d7%95%d7%91%d7%95%d7%aa/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "MALU WILZ: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:mizrahi:daka90",
+   "storeId": "daka90",
+   "requires": [
+    "mizrahi"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.mizrahi-tefahot.co.il/hacartis/culture/daka-90/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 1
+   },
+   "title": "מזרחי טפחות: 1% הנחה",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "golden:netaefrati-club:netaefrati",
+   "storeId": "netaefrati",
+   "requires": [
+    "netaefrati-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.netaefrati.com/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "title": "נטע אפרתי: 5% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:onlys-club:onlys",
+   "storeId": "onlys",
+   "requires": [
+    "onlys-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.onlys.co.il/clubTerms.html",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "אונליז: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:originals-club:originals",
+   "storeId": "originals",
+   "requires": [
+    "originals-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%90%D7%AA%D7%A8-%D7%90%D7%95%D7%A8%D7%99%D7%92%D7%99%D7%A0%D7%9C%D7%A1",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "title": "אוריג'ינלס: 5% הנחה",
+   "payment": "any"
+  },
+  {
+   "id": "golden:pais-plus:ofran",
+   "storeId": "ofran",
+   "requires": [
+    "pais-plus"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://paisplus.co.il/product/33771",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "validTo": "2027-12-31",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "title": "פיס פלוס: 10% הנחה",
+   "payment": "any"
+  },
+  {
+   "id": "golden:paz:pizza-hut",
+   "storeId": "pizza-hut",
+   "requires": [
+    "paz"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "פז: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:paz:super-pharm",
+   "storeId": "super-pharm",
+   "requires": [
+    "paz"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "title": "פז: 5% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:paz:yellow",
+   "storeId": "yellow",
+   "requires": [
+    "paz"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://www.paz.co.il/content/termsclub",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 10
+   },
+   "title": "פז: 10% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:ruzilia-club:ruzilia",
+   "storeId": "ruzilia",
+   "requires": [
+    "ruzilia-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://ruzilia.co.il/terms/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 6
+   },
+   "title": "רוזיליה: 6% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:salomon-club:salomon",
+   "storeId": "salomon",
+   "requires": [
+    "salomon-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://salomonsports.co.il/membersclub/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 5
+   },
+   "title": "סלומון: 5% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:shoofra-club:shoofra",
+   "storeId": "shoofra",
+   "requires": [
+    "shoofra-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://www.shoofra.co.il/club/",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 7
+   },
+   "title": "שופרא: 7% הנחה",
+   "payment": "any"
+  },
+  {
+   "id": "golden:tiv-club:tiv-taam",
+   "storeId": "tiv-taam",
+   "requires": [
+    "tiv-club"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://public-cdn-prd.self-point.com/retailers/1062/resources/1778596002975-0.7776635575547133.pdf",
+   "lastVerified": "2026-12-20",
+   "source": "golden",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "points_percent",
+    "value": 3
+   },
+   "title": "טיב טעם: 3% בנקודות",
+   "payment": "any"
+  },
+  {
+   "id": "golden:tov:ofran",
+   "storeId": "ofran",
+   "requires": [
+    "tov"
+   ],
+   "validOnline": "yes",
+   "sourceUrl": "https://tovplus.org.il/product/33771",
+   "lastVerified": "2026-12-29",
+   "source": "golden",
+   "validTo": "2027-12-31",
+   "type": "cobrand_card",
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "title": "טוב: 10% הנחה",
+   "payment": "any"
   },
   {
    "id": "golden:everyone:lukachari:signup",
