@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T12:28:26Z",
+ "generatedAt": "2026-12-29T15:48:11Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -5914,6 +5914,34 @@
    "notes": "Read on the public mycorporate.co.il page 2026-12-10 through ClubFetcher (no login): '5% הנחה אוטומטית למשלמים בכרטיס המועדון'; 'מזמינים הכול אונליין'. Valid until 10.01.2027 ('תוקף ההטבה עד - 10.01.2027'). ZMRM is an online booking site for guest units, villas and hotels. Not confirmed nightly (no PAGE_QUOTES reader for this page yet).",
    "source": "manual",
    "payment": "club_card"
+  },
+  {
+   "id": "cultbeauty-new:cultbeauty",
+   "storeId": "cultbeauty",
+   "type": "coupon_code",
+   "title": "קוד CBNEW: 20% הנחה · לרכישה ראשונה · בכניסה לחשבון · לא על כל המוצרים",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "code": "CBNEW",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "actionUrl": "https://www.cultbeauty.com/c/promotions/nca/",
+   "sourceUrl": "https://www.cultbeauty.com/c/promotions/nca/",
+   "lastVerified": "2026-12-29",
+   "notes": "'We’re giving you 20% off your first haul', 'Must be logged in to Redeem', two lists of excluded products. Replaces the FIRST15 row of everyone.json (15%), whose page now says 'up to 15%'. International site, ships to Israel (foreign_shops.json). On the site; whether the app takes the code is not written (unknown). Read through ClubFetcher 2026-12-29 (HTTP 200, no login). No end date on the page. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "terms": [
+    "לרכישה ראשונה",
+    "בכניסה לחשבון בלבד",
+    "לא על מוצרים מרשימת ההחרגות"
+   ],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": true,
+   "source": "manual"
   },
   {
    "id": "delek:burger-king",
@@ -15465,6 +15493,32 @@
    "payment": "club_credit_card"
   },
   {
+   "id": "myprotein-new:myprotein",
+   "storeId": "myprotein",
+   "type": "coupon_code",
+   "title": "קוד NEWMYP: 10% הנחה נוספת · להזמנה ראשונה",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": "NEWMYP",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "actionUrl": "https://www.myprotein.co.il/",
+   "sourceUrl": "https://www.myprotein.co.il/",
+   "lastVerified": "2026-12-29",
+   "notes": "'Extra 10% on first order | Code: NEWMYP' on the Israeli site. Valid on the site; whether the app takes the code too is not written (unknown). Read through ClubFetcher 2026-12-29 (HTTP 200, no login). No end date on the page. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "terms": [
+    "להזמנה ראשונה"
+   ],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": true,
+   "source": "manual"
+  },
+  {
    "id": "netaefrati-club:netaefrati",
    "storeId": "netaefrati",
    "type": "cobrand_card",
@@ -23952,7 +24006,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=81",
@@ -24555,29 +24609,6 @@
    "title": "תו קנייה למאפה נאמן באמדוקס: חיסכון 13%"
   },
   {
-   "id": "golden:amdocs-card:machsanei-hashmal",
-   "storeId": "machsanei-hashmal",
-   "requires": [
-    "amdocs-card"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=E7F49964-C66D-4FC9-BE5A-60420279&category_id=16",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "validTo": "2026-12-31",
-   "redeemUntil": "2031-12-31",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=E7F49964-C66D-4FC9-BE5A-60420279&category_id=16",
-   "discount": {
-    "kind": "percent",
-    "value": 6,
-    "faceValue": 500,
-    "price": 470
-   },
-   "title": "שובר למחסני חשמל באמדוקס: חיסכון 6% · בחנות בלבד · אחד בעסקה"
-  },
-  {
    "id": "golden:amdocs-card:magnolia",
    "storeId": "magnolia",
    "requires": [
@@ -24974,7 +25005,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://amdocs.style.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=81",
@@ -66287,28 +66318,6 @@
    "title": "תו קנייה לשטיחי כרמל בלייף סטייל: חיסכון 20% · אחד בעסקה"
   },
   {
-   "id": "golden:lifestyle:carrefour",
-   "storeId": "carrefour",
-   "requires": [
-    "lifestyle"
-   ],
-   "validOnline": "yes",
-   "sourceUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=B52F7D18-43BF-45D1-92BF-A81EC8CC&category_id=7",
-   "lastVerified": "2026-12-29",
-   "source": "golden",
-   "validTo": "2026-12-31",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=B52F7D18-43BF-45D1-92BF-A81EC8CC&category_id=7",
-   "discount": {
-    "kind": "percent",
-    "value": 6,
-    "faceValue": 500,
-    "price": 470
-   },
-   "title": "שובר קרפור בלייף סטייל: חיסכון 6% · אחד בעסקה"
-  },
-  {
    "id": "golden:lifestyle:carters",
    "storeId": "carters",
    "requires": [
@@ -66548,7 +66557,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327&category_id=90",
@@ -66820,7 +66829,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://lifestyle.style.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=90",
@@ -68367,7 +68376,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingp.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=81",
@@ -69931,7 +69940,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.livingclub.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=81",
@@ -86432,7 +86441,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=16",
@@ -86498,7 +86507,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327&category_id=81",
@@ -87018,7 +87027,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=81",
@@ -87256,7 +87265,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://powercard.style.co.il/?page=Benefit&uuid=59a2a726-36dc-48f3-8596-1cd7eba1&category_id=16",
@@ -96136,7 +96145,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=bcb14e69-51f7-4aa2-a95d-ae9c7327&category_id=81",
@@ -96159,7 +96168,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=db665d0f-3f18-4337-a18a-244af82c&category_id=81",
@@ -96431,7 +96440,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://tov.style.co.il/?page=Benefit&uuid=c7652366-5acd-4a9a-a085-5bd1baad&category_id=81",
@@ -97832,7 +97841,7 @@
    ],
    "validOnline": "no",
    "sourceUrl": "https://tovplus.org.il/product/30900",
-   "lastVerified": "2026-12-27",
+   "lastVerified": "2026-12-29",
    "source": "golden",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
@@ -100954,7 +100963,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=df9b38a6-7c6c-4b81-b4ea-c42a5f93&category_id=81",
@@ -101797,7 +101806,7 @@
    "lastVerified": "2026-12-29",
    "source": "golden",
    "validTo": "2026-12-31",
-   "redeemUntil": "2031-10-19",
+   "redeemUntil": "2031-12-09",
    "type": "prepaid_voucher",
    "actionTiming": "before_checkout",
    "actionUrl": "https://vegan-friendly.style.co.il/?page=Benefit&uuid=bab3994e-ce6a-41d7-961c-3c2ec1a4&category_id=81",
@@ -102715,33 +102724,6 @@
    "sourceUrl": "https://clearly.co.il/",
    "lastVerified": "2026-12-12",
    "source": "golden"
-  },
-  {
-   "id": "golden:everyone:cultbeauty:code",
-   "storeId": "cultbeauty",
-   "type": "coupon_code",
-   "title": "קוד FIRST15: 15% הנחה · לרכישה ראשונה בלבד",
-   "requires": [],
-   "discount": {
-    "kind": "percent",
-    "value": 15
-   },
-   "code": "FIRST15",
-   "validOnline": "yes",
-   "actionTiming": "at_checkout",
-   "sourceUrl": "https://www.cultbeauty.com/c/info/promotions/all/",
-   "lastVerified": "2026-12-26",
-   "source": "golden",
-   "terms": [
-    "לרכישה ראשונה בלבד",
-    "רק על מוצרים מרשימת המבצע, בלי מבצעים וחלק מהמותגים",
-    "first haul"
-   ],
-   "codeSource": {
-    "kind": "store"
-   },
-   "firstPurchase": true,
-   "checkedAt": "2026-12-26"
   },
   {
    "id": "golden:everyone:daphneskin:signup",
@@ -104615,6 +104597,33 @@
    "sourceUrl": "https://yvesrocher.co.il/",
    "lastVerified": "2026-11-08",
    "source": "golden"
+  },
+  {
+   "id": "golden:everyone:cultbeauty:code",
+   "storeId": "cultbeauty",
+   "type": "coupon_code",
+   "title": "קוד FIRST15: 15% הנחה · לרכישה ראשונה בלבד",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "code": "FIRST15",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.cultbeauty.com/c/info/promotions/all/",
+   "lastVerified": "2026-12-26",
+   "source": "golden",
+   "terms": [
+    "לרכישה ראשונה בלבד",
+    "רק על מוצרים מרשימת המבצע, בלי מבצעים וחלק מהמותגים",
+    "first haul"
+   ],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": true,
+   "checkedAt": "2026-12-26"
   },
   {
    "id": "golden:abraham-one-club:abraham",
