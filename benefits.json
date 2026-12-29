@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T12:20:32Z",
+ "generatedAt": "2026-12-29T12:28:26Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -102603,7 +102603,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://brownhotels.co.il/deals-jerusalem",
+   "actionUrl": "https://brownhotels.co.il/club-brown",
    "sourceUrl": "https://brownhotels.co.il/deals-jerusalem",
    "lastVerified": "2026-12-05",
    "source": "golden"
@@ -103181,7 +103181,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://iconix.co.il/",
+   "actionUrl": "https://iconix.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
    "sourceUrl": "https://iconix.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
    "lastVerified": "2026-11-29",
    "source": "golden"
@@ -103839,7 +103839,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.onlys.co.il/beauty",
+   "actionUrl": "https://www.onlys.co.il/club",
    "sourceUrl": "https://www.onlys.co.il/beauty",
    "lastVerified": "2026-12-05",
    "source": "golden"
@@ -103857,7 +103857,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://originals.co.il/",
+   "actionUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%99%D7%95%D7%95%D7%A8-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%9C%D7%A0%D7%99%D7%95%D7%96%D7%9C%D7%98%D7%A8",
    "sourceUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%99%D7%95%D7%95%D7%A8-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%9C%D7%A0%D7%99%D7%95%D7%96%D7%9C%D7%98%D7%A8",
    "lastVerified": "2026-12-03",
    "source": "golden"
@@ -103916,7 +103916,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://palphot.co.il/",
+   "actionUrl": "https://palphot.co.il/collections/sales-collection",
    "sourceUrl": "https://palphot.co.il/collections/sales-collection",
    "lastVerified": "2026-11-28",
    "source": "golden"
@@ -104444,7 +104444,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://vans.co.il/",
+   "actionUrl": "https://vans.co.il/club/",
    "sourceUrl": "https://vans.co.il/product-category/outlet/%d7%a0%d7%a9%d7%99%d7%9d-outlet/",
    "lastVerified": "2026-12-03",
    "source": "golden"
