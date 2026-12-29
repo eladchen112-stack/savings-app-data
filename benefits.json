@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T08:18:26Z",
+ "generatedAt": "2026-12-29T08:34:17Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -97820,6 +97820,28 @@
    "title": "תו נטען+: 30% הנחה בטעינה"
   },
   {
+   "id": "golden:tov:cafe-greg",
+   "storeId": "cafe-greg",
+   "requires": [
+    "tov"
+   ],
+   "validOnline": "no",
+   "sourceUrl": "https://tovplus.org.il/product/30900",
+   "lastVerified": "2026-12-27",
+   "source": "golden",
+   "type": "prepaid_voucher",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://tovplus.org.il/product/30900",
+   "discount": {
+    "kind": "percent",
+    "value": 14,
+    "faceValue": 156,
+    "price": 134.0,
+    "clubPrice": 109.0
+   },
+   "title": "ארוחת בוקר זוגית ברשת קפה גרג בטוב: חיסכון 14% · בחנות בלבד"
+  },
+  {
    "id": "golden:tov:carmel-floor",
    "storeId": "carmel-floor",
    "requires": [
@@ -105131,28 +105153,6 @@
    "sourceUrl": "https://www.sebocalm.co.il/",
    "lastVerified": "2026-12-03",
    "source": "golden"
-  },
-  {
-   "id": "golden:tov:cafe-greg",
-   "storeId": "cafe-greg",
-   "requires": [
-    "tov"
-   ],
-   "validOnline": "no",
-   "sourceUrl": "https://tovplus.org.il/product/30900",
-   "lastVerified": "2026-12-27",
-   "source": "golden",
-   "type": "prepaid_voucher",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://tovplus.org.il/product/30900",
-   "discount": {
-    "kind": "percent",
-    "value": 14,
-    "faceValue": 156,
-    "price": 134.0,
-    "clubPrice": 78.0
-   },
-   "title": "ארוחת בוקר זוגית ברשת קפה גרג בטוב: חיסכון 14% · בחנות בלבד"
   },
   {
    "id": "golden:everyone:noritamy:signup",
