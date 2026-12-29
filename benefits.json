@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T15:48:11Z",
+ "generatedAt": "2026-12-29T17:23:52Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -6798,6 +6798,46 @@
    "sourceUrl": "https://www.eggedclub.co.il/?page=Benefit&uuid=668292F3-EF7E-40B7-BBE3-DB626F38",
    "lastVerified": "2026-12-29",
    "notes": "Read on the club's public page 2026-12-19 through ClubFetcher (no login): 'שווי הטבה ₪ 75', 'מחיר מוזל ₪ 59', 'לרכישה עד 31.12.2026', 'זכאות עד 5 שוברים לחודש קלנדרי'. Redemption as worded: 'מימוש הקופון אפשרי בהזמנה דרך האתר או האפליקציה בלבד. אינו תקף בהזמנות טלפוניות או ברכישה ישירה בסניפים'. Site or app only, not at the branch counter. Delivery fee and toppings are not covered.",
+   "source": "manual"
+  },
+  {
+   "id": "everyone:ace:club-join",
+   "storeId": "ace",
+   "type": "coupon_code",
+   "title": "50 ₪ הנחה באייס בקנייה מעל 100 ₪ למצטרפים חדשים למועדון, מיום אחרי ההצטרפות",
+   "requires": [],
+   "discount": {
+    "kind": "fixed",
+    "value": 50,
+    "minSpend": 100
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.ace.co.il/clubnew_web",
+   "sourceUrl": "https://www.ace.co.il/clubnew_web",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on ACE's own page 2026-12-29 through ClubFetcher: '50 ש\"ח הנחה בקניה ב-100 ש\"ח כולל כפל מבצעים'. New ACE CLUB members only, once, on the site (logged in with the same phone number) or in ACE and AutoDepot branches. Opens a day after joining, valid 30 days from issue. Stacks with sales, not with other benefits or coupons. The page does not state whether joining costs money.",
+   "source": "manual"
+  },
+  {
+   "id": "everyone:ace:telegram",
+   "storeId": "ace",
+   "type": "coupon_code",
+   "title": "50 ₪ הנחה באתר אייס בקנייה מעל 299 ₪, למצטרפים לערוץ הטלגרם של אייס",
+   "requires": [],
+   "discount": {
+    "kind": "fixed",
+    "value": 50,
+    "minSpend": 299
+   },
+   "code": null,
+   "validOnline": "yes",
+   "actionTiming": "before_checkout",
+   "actionUrl": "https://www.ace.co.il/",
+   "sourceUrl": "https://www.ace.co.il/",
+   "lastVerified": "2026-12-29",
+   "notes": "Read in the top bar of ace.co.il 2026-12-29 through ClubFetcher: 'רוצים 50 ₪ הנחה בקניה ב-299 ₪ ומעלה באתר אייס בלבד? כנסו לטלגרם'. The code is given in the store's Telegram channel, which was not read. Online only.",
    "source": "manual"
   },
   {
@@ -18750,6 +18790,108 @@
    "notes": "Read on Spotify's own public student page for Israel 2026-12-10 through ClubFetcher (no login): 'סטודנטים נהנים ממינוי Premium בחינם למשך חודש'; 'רק 12.90 ₪ לחודש לאחר מכן. ניתן לבטל בכל עת.'; 'המבצע זמין רק לסטודנטים שרשומים במוסדות אקדמיים מוכרים שעוד לא התנסו ב-Premium'. Redemption as worded: the page is the sign-up page itself ('מינוי Premium'). Eligibility is enrolment at a recognised academic institution, which Spotify checks through the outside service SheerID (as the reader found on the page), not a specific student card. The page states no regular price, so no percent: a product price per month. Not confirmed nightly. Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
    "source": "manual",
    "payment": "any"
+  },
+  {
+   "id": "style-clubs:dror-tools",
+   "storeId": "dror-tools",
+   "type": "cobrand_card",
+   "title": "2% הנחה בדרור כלי עבודה בתשלום בכרטיס האשראי של המועדון",
+   "requires": [
+    "adif",
+    "amdocs-card",
+    "amex",
+    "campus",
+    "corporate",
+    "egged-driver",
+    "flycard",
+    "icard",
+    "insurance-agents",
+    "isracard-top",
+    "isracard-young",
+    "living",
+    "tov-credit",
+    "vegan-friendly"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 2
+   },
+   "validOnline": "unknown",
+   "actionTiming": "at_checkout",
+   "validTo": "2027-01-29",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=fe392a5c-d921-4bea-b8db-be952d85",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the public page of each of the 14 clubs in requires 2026-12-29 (the same card, uuid fe392a5c-d921-4bea-b8db-be952d85, on every club's catalog) through ClubFetcher (no login): '2% הנחה אוטומטית למשלמים בכרטיס המועדון', 'תוקף ההטבה עד - 29.01.2027'. The page links to dror-tools.co.il but does not say whether the discount holds on the site, so validOnline is unknown. One row for all the clubs: 14 rows a store broke the nightly read budget. The nightly check reads the Isracard TOP page only.",
+   "source": "manual",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "style-clubs:limor-paints",
+   "storeId": "limor-paints",
+   "type": "cobrand_card",
+   "title": "2% הנחה בלימור צבעים בתשלום בכרטיס האשראי של המועדון",
+   "requires": [
+    "adif",
+    "amdocs-card",
+    "amex",
+    "campus",
+    "corporate",
+    "egged-driver",
+    "flycard",
+    "icard",
+    "insurance-agents",
+    "isracard-top",
+    "isracard-young",
+    "living",
+    "tov-credit",
+    "vegan-friendly"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 2
+   },
+   "validOnline": "unknown",
+   "actionTiming": "at_checkout",
+   "validTo": "2027-01-29",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=53825d46-d7d6-4ffb-b3b8-1f611563",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the public page of each of the 14 clubs in requires 2026-12-29 (the same card, uuid 53825d46-d7d6-4ffb-b3b8-1f611563, on every club's catalog) through ClubFetcher (no login): '2% הנחה אוטומטית למשלמים בכרטיס המועדון', 'תוקף ההטבה עד - 29.01.2027'. The page links to limor.biz but does not say whether the discount holds on the site, so validOnline is unknown. One row for all the clubs: 14 rows a store broke the nightly read budget. The nightly check reads the Isracard TOP page only.",
+   "source": "manual",
+   "payment": "club_credit_card"
+  },
+  {
+   "id": "style-clubs:pla-tools",
+   "storeId": "pla-tools",
+   "type": "cobrand_card",
+   "title": "3% הנחה בפ.ל.א. כלי עבודה בתשלום בכרטיס האשראי של המועדון",
+   "requires": [
+    "adif",
+    "amdocs-card",
+    "amex",
+    "campus",
+    "corporate",
+    "egged-driver",
+    "flycard",
+    "icard",
+    "insurance-agents",
+    "isracard-top",
+    "isracard-young",
+    "living",
+    "tov-credit",
+    "vegan-friendly"
+   ],
+   "discount": {
+    "kind": "percent",
+    "value": 3
+   },
+   "validOnline": "unknown",
+   "actionTiming": "at_checkout",
+   "validTo": "2027-01-29",
+   "sourceUrl": "https://top.style.co.il/?page=Benefit&uuid=fcf7098c-38d5-42bc-b53f-ff85531e",
+   "lastVerified": "2026-12-29",
+   "notes": "Read on the public page of each of the 14 clubs in requires 2026-12-29 (the same card, uuid fcf7098c-38d5-42bc-b53f-ff85531e, on every club's catalog) through ClubFetcher (no login): '3% הנחה אוטומטית למשלמים בכרטיס המועדון', 'תוקף ההטבה עד - 29.01.2027'. The page links to plotools.co.il but does not say whether the discount holds on the site, so validOnline is unknown. One row for all the clubs: 14 rows a store broke the nightly read budget. The nightly check reads the Isracard TOP page only.",
+   "source": "manual",
+   "payment": "club_credit_card"
   },
   {
    "id": "tiv-club:tiv-taam",
