@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T08:34:17Z",
+ "generatedAt": "2026-12-29T11:34:17Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -104144,24 +104144,6 @@
    "actionUrl": "https://www.skechers.co.il/",
    "sourceUrl": "https://www.skechers.co.il/",
    "lastVerified": "2026-12-03",
-   "source": "golden"
-  },
-  {
-   "id": "golden:everyone:sodastream:signup",
-   "storeId": "sodastream",
-   "type": "coupon_code",
-   "title": "15% הנחה בהרשמה, לקנייה אחת באתר",
-   "requires": [],
-   "discount": {
-    "kind": "percent",
-    "value": 15
-   },
-   "code": null,
-   "validOnline": "yes",
-   "actionTiming": "before_checkout",
-   "actionUrl": "https://sodastream.co.il/blogs/legal/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%94%D7%92%D7%A8%D7%9C%D7%94-%D7%A1%D7%95%D7%93%D7%94%D7%A1%D7%98%D7%A8%D7%99%D7%9D-%D7%92%D7%9C%D7%92%D7%9C-%D7%94%D7%9E%D7%96%D7%9C-2026",
-   "sourceUrl": "https://sodastream.co.il/blogs/legal/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%94%D7%92%D7%A8%D7%9C%D7%94-%D7%A1%D7%95%D7%93%D7%94%D7%A1%D7%98%D7%A8%D7%99%D7%9D-%D7%92%D7%9C%D7%92%D7%9C-%D7%94%D7%9E%D7%96%D7%9C-2026",
-   "lastVerified": "2026-12-11",
    "source": "golden"
   },
   {
