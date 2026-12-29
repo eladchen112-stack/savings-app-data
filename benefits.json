@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T17:23:52Z",
+ "generatedAt": "2026-12-29T18:02:30Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -5914,6 +5914,76 @@
    "notes": "Read on the public mycorporate.co.il page 2026-12-10 through ClubFetcher (no login): '5% הנחה אוטומטית למשלמים בכרטיס המועדון'; 'מזמינים הכול אונליין'. Valid until 10.01.2027 ('תוקף ההטבה עד - 10.01.2027'). ZMRM is an online booking site for guest units, villas and hotels. Not confirmed nightly (no PAGE_QUOTES reader for this page yet).",
    "source": "manual",
    "payment": "club_card"
+  },
+  {
+   "id": "myprotein-app:myprotein",
+   "storeId": "myprotein",
+   "type": "coupon_code_app_only",
+   "title": "קוד APP5: 5% הנחה נוספת · באפליקציה בלבד",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "code": "APP5",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.myprotein.co.il/",
+   "lastVerified": "2026-12-29",
+   "notes": "Valid in the store's app only: 'App Exclusive | Extra 5% - USE CODE: APP5', 'Extra 5% on App using code: APP5'. Read through ClubFetcher 2026-12-29 (HTTP 200, no login). No end date on the page. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "terms": [
+    "באפליקציה בלבד"
+   ],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": false
+  },
+  {
+   "id": "qeeq-app:qeeq",
+   "storeId": "qeeq",
+   "type": "coupon_code_app_only",
+   "title": "5% הנחה · להזמנה ראשונה · באפליקציה בלבד",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.qeeq.com/",
+   "lastVerified": "2026-12-29",
+   "notes": "Valid in the app only: 'Enjoy 5% off your first app booking'. Read through ClubFetcher 2026-12-29 (HTTP 200, no login). No end date on the page. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "terms": [
+    "באפליקציה בלבד",
+    "להזמנה ראשונה"
+   ],
+   "firstPurchase": true
+  },
+  {
+   "id": "voye-app:voye",
+   "storeId": "voye",
+   "type": "coupon_code_app_only",
+   "title": "קוד APP10: 10% הנחה · להזמנה ראשונה · באפליקציה בלבד",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "code": "APP10",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://voyeglobal.com/",
+   "lastVerified": "2026-12-29",
+   "notes": "Valid in the app only: 'Use coupon code APP10 on your first app order and get 10% off', 'Download the App & Save 10% on Your First Order'. Read through ClubFetcher 2026-12-29 (HTTP 200, no login). No end date on the page. Confirmed nightly by manual_pages.py (PAGE_QUOTES).",
+   "terms": [
+    "באפליקציה בלבד",
+    "להזמנה ראשונה"
+   ],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": true
   },
   {
    "id": "cultbeauty-new:cultbeauty",
