@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-29T11:34:17Z",
+ "generatedAt": "2026-12-29T12:20:32Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -3042,6 +3042,7 @@
    ],
    "validOnline": "unknown",
    "actionTiming": "before_checkout",
+   "actionUrl": "https://www.cal-store.co.il/product.php?pid=B061D57F-31D7-478B-BE5C-F458A29C7B0A&cid=D8982F12-0F04-4EF8-88EA-2E0EDB028B15",
    "sourceUrl": "https://www.cal-store.co.il/productlist.php?cid=D8982F12-0F04-4EF8-88EA-2E0EDB028B15",
    "lastVerified": "2026-12-29",
    "notes": "Read on the public www.cal-store.co.il list page 2026-12-10 through ClubFetcher (no login): '50 ₪ הנחה למופעי סטנד אפ באתר קומי COMY'. The same list has a line per comedian with the same 50 ILS; this row is the general line. The product page loads its text by script, so the redemption channel and the limits are not read: validOnline unknown. Bought with a Cal card in the card's public experiences store (www.cal-store.co.il); the list is public, buying needs the card holder. Confirmed nightly by manual_pages.py (PAGE_QUOTES in pipeline/manual_quotes.json): while the page still says '50 ₪ הנחה למופעי סטנד אפ באתר קומי COMY'. Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
@@ -3064,6 +3065,7 @@
    ],
    "validOnline": "unknown",
    "actionTiming": "before_checkout",
+   "actionUrl": "https://www.cal-store.co.il/product.php?pid=2049D4AF-D635-40AA-BD1B-91C2169E1F70&cid=245800AC-2319-4AD9-8E0B-55C27B3186B2",
    "sourceUrl": "https://www.cal-store.co.il/productlist.php?cid=245800AC-2319-4AD9-8E0B-55C27B3186B2",
    "lastVerified": "2026-12-19",
    "notes": "Read on the public www.cal-store.co.il list page 2026-12-10 through ClubFetcher (no login): list line 'הבימה - כרטיסים להצגה לרגע האחרון ב ₪ 69 במקום ₪220'. The product page loads its text by script, so the redemption channel and the limits are not read: validOnline unknown. Bought with a Cal card in the card's public experiences store (www.cal-store.co.il); the list is public, buying needs the card holder. Not confirmed nightly (no reader for this store's lists yet). Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
@@ -3132,6 +3134,7 @@
    ],
    "validOnline": "unknown",
    "actionTiming": "before_checkout",
+   "actionUrl": "https://www.cal-store.co.il/product.php?pid=D4A7BB08-3927-47ED-8868-7D7DF60FA285&cid=E0D0497C-B57D-46C8-BE0D-A2BB89306D0F",
    "sourceUrl": "https://www.cal-store.co.il/productlist.php?cid=E0D0497C-B57D-46C8-BE0D-A2BB89306D0F",
    "lastVerified": "2026-12-19",
    "notes": "Read on the public www.cal-store.co.il list page 2026-12-10 through ClubFetcher (no login): list line 'מדעטק מוזיאון למדע חיפה ב ₪ 72 במקום ₪93'. The product page loads its text by script, so the redemption channel and the limits are not read: validOnline unknown. Bought with a Cal card in the card's public experiences store (www.cal-store.co.il); the list is public, buying needs the card holder. Not confirmed nightly (no reader for this store's lists yet). Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
@@ -6147,6 +6150,7 @@
    ],
    "validOnline": "unknown",
    "actionTiming": "before_checkout",
+   "actionUrl": "https://www.diners-store.co.il/product.php?pid=C0487E6E-5467-41FA-BA49-A8CEE8B1AA13&cid=57D03C04-54E8-4090-A94D-A9893A62D03A",
    "sourceUrl": "https://www.diners-store.co.il/productlist.php?cid=57D03C04-54E8-4090-A94D-A9893A62D03A",
    "lastVerified": "2026-12-29",
    "notes": "Read on the public www.diners-store.co.il list page 2026-12-10 through ClubFetcher (no login): '50 ₪ הנחה למופעי סטנד אפ באתר קומי COMY'. The same list has a line per comedian with the same 50 ILS; this row is the general line. The product page loads its text by script, so the redemption channel and the limits are not read: validOnline unknown. Bought with a Diners card in the card's public experiences store (www.diners-store.co.il); the list is public, buying needs the card holder. Confirmed nightly by manual_pages.py (PAGE_QUOTES in pipeline/manual_quotes.json): while the page still says '50 ₪ הנחה למופעי סטנד אפ באתר קומי COMY'. Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
@@ -6191,6 +6195,7 @@
    ],
    "validOnline": "unknown",
    "actionTiming": "before_checkout",
+   "actionUrl": "https://www.diners-store.co.il/product.php?pid=00500445-B06A-4468-A1B6-3DC1B1566323&cid=99E92816-BFBD-48EB-8015-7B02E99DCAC1",
    "sourceUrl": "https://www.diners-store.co.il/productlist.php?cid=99E92816-BFBD-48EB-8015-7B02E99DCAC1",
    "lastVerified": "2026-12-19",
    "notes": "Read on the public www.diners-store.co.il list page 2026-12-10 through ClubFetcher (no login): list line 'הבימה - כרטיסים להצגה לרגע האחרון ב ₪ 69 במקום ₪220'. The product page loads its text by script, so the redemption channel and the limits are not read: validOnline unknown. Bought with a Diners card in the card's public experiences store (www.diners-store.co.il); the list is public, buying needs the card holder. Not confirmed nightly (no reader for this store's lists yet). Re-read 2026-12-19 through ClubFetcher: the page still says the same.",
@@ -103176,7 +103181,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://iconix.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
+   "actionUrl": "https://iconix.co.il/",
    "sourceUrl": "https://iconix.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%9E%D7%95%D7%A2%D7%93%D7%95%D7%9F-%D7%9C%D7%A7%D7%95%D7%97%D7%95%D7%AA",
    "lastVerified": "2026-11-29",
    "source": "golden"
@@ -103798,7 +103803,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://o-lingerie.co.il/pages/shipping-delivery",
+   "actionUrl": "https://o-lingerie.co.il/",
    "sourceUrl": "https://o-lingerie.co.il/pages/shipping-delivery",
    "lastVerified": "2026-11-28",
    "source": "golden"
@@ -103852,7 +103857,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%99%D7%95%D7%95%D7%A8-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%9C%D7%A0%D7%99%D7%95%D7%96%D7%9C%D7%98%D7%A8",
+   "actionUrl": "https://originals.co.il/",
    "sourceUrl": "https://originals.co.il/pages/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F-%D7%93%D7%99%D7%95%D7%95%D7%A8-%D7%94%D7%A8%D7%A9%D7%9E%D7%94-%D7%9C%D7%A0%D7%99%D7%95%D7%96%D7%9C%D7%98%D7%A8",
    "lastVerified": "2026-12-03",
    "source": "golden"
@@ -103911,7 +103916,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://palphot.co.il/collections/sales-collection",
+   "actionUrl": "https://palphot.co.il/",
    "sourceUrl": "https://palphot.co.il/collections/sales-collection",
    "lastVerified": "2026-11-28",
    "source": "golden"
@@ -103929,7 +103934,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://www.panta-rei.com/customer-service/shipping",
+   "actionUrl": "https://www.panta-rei.com/",
    "sourceUrl": "https://www.panta-rei.com/customer-service/shipping",
    "lastVerified": "2026-12-03",
    "source": "golden"
@@ -104439,7 +104444,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://vans.co.il/product-category/outlet/%d7%a0%d7%a9%d7%99%d7%9d-outlet/",
+   "actionUrl": "https://vans.co.il/",
    "sourceUrl": "https://vans.co.il/product-category/outlet/%d7%a0%d7%a9%d7%99%d7%9d-outlet/",
    "lastVerified": "2026-12-03",
    "source": "golden"
@@ -104493,7 +104498,7 @@
    "code": null,
    "validOnline": "yes",
    "actionTiming": "before_checkout",
-   "actionUrl": "https://whitespace.co.il/pages/promotions-terms",
+   "actionUrl": "https://whitespace.co.il/",
    "sourceUrl": "https://whitespace.co.il/pages/promotions-terms",
    "lastVerified": "2026-11-28",
    "source": "golden"
