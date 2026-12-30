@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-30T00:23:37Z",
+ "generatedAt": "2026-12-30T06:11:10Z",
  "benefits": [
   {
    "id": "abraham-one-club:abraham",
@@ -11491,7 +11491,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות אמריקן אקספרס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 36 of 43 benefit lines for this card, on 43 shows read today; other values there: 100, 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11513,7 +11513,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות כאל\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 48 of 48 benefit lines for this card, on 48 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11535,7 +11535,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Diners\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 44 of 44 benefit lines for this card, on 44 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11557,7 +11557,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/itay_levi",
    "sourceUrl": "https://www.kupat.co.il/itay_levi",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות הנוסע המתמיד FLYCARD\": \"100 ש\"ח הנחה לכרטיס יחיד\". Given on 36 of 61 benefit lines for this card, on 61 shows read today; other values there: 50, 80. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11579,7 +11579,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות ישראכרט\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 63 of 64 benefit lines for this card, on 64 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11601,7 +11601,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות לאומי בונוס\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 57 of 57 benefit lines for this card, on 57 shows read today. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -11623,8 +11623,8 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
-   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות MAX\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 59 of 60 benefit lines for this card, on 59 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
+   "lastVerified": "2026-12-29",
+   "notes": "Kupat's own public site (no login), \"הטבה ללקוחות MAX\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 60 of 61 benefit lines for this card, on 60 shows read today; other values there: 60. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
   },
@@ -11645,7 +11645,7 @@
    "actionTiming": "before_checkout",
    "actionUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
    "sourceUrl": "https://www.kupat.co.il/ef_piano_recital_yablonskaya",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-29",
    "notes": "Kupat's own public site (no login), \"הטבה ללקוחות Poalim Wonder\": \"50 ש\"ח הנחה לכרטיס יחיד\". Given on 65 of 66 benefit lines for this card, on 66 shows read today; other values there: 70. Site-level row for selected shows (stage A, DECISIONS 9.12); bought on the issuer's site, which the show page links to.",
    "source": "kupat",
    "payment": "club_credit_card"
@@ -18776,8 +18776,8 @@
    "validFrom": "2026-11-29",
    "validTo": "2027-01-02",
    "sourceUrl": "https://res.cloudinary.com/shufersal/prod/policy/Takanon_SBOX.pdf",
-   "lastVerified": "2026-12-28",
-   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261228-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
+   "lastVerified": "2026-12-29",
+   "notes": "Price-transparency file PromoFull7290027600007-002-413-20261229-034000. Raw description: SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
    "source": "shufersal-promos",
    "payment": "club_credit_card"
   },
@@ -103771,29 +103771,6 @@
    "source": "golden"
   },
   {
-   "id": "golden:everyone:lookfantastic:code",
-   "storeId": "lookfantastic",
-   "type": "coupon_code",
-   "title": "קוד FLASH25: 25% הנחה",
-   "requires": [],
-   "discount": {
-    "kind": "percent",
-    "value": 25
-   },
-   "code": "FLASH25",
-   "validOnline": "yes",
-   "actionTiming": "at_checkout",
-   "sourceUrl": "https://www.lookfantastic.com/",
-   "lastVerified": "2026-12-28",
-   "source": "golden",
-   "terms": [],
-   "codeSource": {
-    "kind": "store"
-   },
-   "firstPurchase": false,
-   "checkedAt": "2026-12-28"
-  },
-  {
    "id": "golden:everyone:lorens:signup",
    "storeId": "lorens",
    "type": "coupon_code",
@@ -104900,6 +104877,29 @@
    "sourceUrl": "https://yvesrocher.co.il/",
    "lastVerified": "2026-11-08",
    "source": "golden"
+  },
+  {
+   "id": "golden:everyone:lookfantastic:code",
+   "storeId": "lookfantastic",
+   "type": "coupon_code",
+   "title": "קוד FLASH25: 25% הנחה",
+   "requires": [],
+   "discount": {
+    "kind": "percent",
+    "value": 25
+   },
+   "code": "FLASH25",
+   "validOnline": "yes",
+   "actionTiming": "at_checkout",
+   "sourceUrl": "https://www.lookfantastic.com/",
+   "lastVerified": "2026-12-28",
+   "source": "golden",
+   "terms": [],
+   "codeSource": {
+    "kind": "store"
+   },
+   "firstPurchase": false,
+   "checkedAt": "2026-12-28"
   },
   {
    "id": "golden:everyone:cultbeauty:code",
